@@ -697,3 +697,254 @@ a:focus {
         min-width: 40px !important;
     }
 }
+
+/* =========================================================
+   SEALECTED FINAL OVERRIDES
+   Suchbereich hell + Prozesspfeile grau/weiß
+   ========================================================= */
+
+
+/* =========================================================
+   LINKER SUCHBEREICH – NAVY KOMPLETT ENTFERNEN
+   ========================================================= */
+
+xtc-search-cruisefinder-top,
+.xtc-search-cruisefinder-top,
+xtc-search-cruisefinder,
+.xtc-search-cruisefinder,
+.xtc-search-cruisefinder-container,
+.xtc-search-cruisefinder-header,
+[class*="cruisefinder-top"],
+[class*="cruisefinder-header"] {
+    background: #f4f4f4 !important;
+    background-color: #f4f4f4 !important;
+    color: #222222 !important;
+    border-color: #dddddd !important;
+}
+
+
+/* auch innere Container hell machen */
+
+xtc-search-cruisefinder-top > div,
+.xtc-search-cruisefinder-top > section,
+.xtc-search-cruisefinder-top .card,
+.xtc-search-cruisefinder-top .card-body,
+.xtc-search-cruisefinder-top .bg-primary,
+.xtc-search-cruisefinder-top .bg-info,
+.xtc-search-cruisefinder-top [class*="primary"],
+.xtc-search-cruisefinder-top [class*="info"] {
+    background: #f4f4f4 !important;
+    background-color: #f4f4f4 !important;
+    color: #222222 !important;
+}
+
+
+/* Überschrift Kreuzfahrtsuche */
+
+xtc-search-cruisefinder-title,
+.xtc-search-cruisefinder-title,
+xtc-search-cruisefinder-top h1,
+xtc-search-cruisefinder-top h2,
+xtc-search-cruisefinder-top h3,
+xtc-search-cruisefinder-top h4 {
+    background: transparent !important;
+    color: #222222 !important;
+}
+
+
+/* Labels dunkel statt weiß */
+
+xtc-search-cruisefinder-top label,
+.xtc-search-cruisefinder-top .form-label,
+.xtc-search-cruisefinder-top .control-label,
+.xtc-search-cruisefinder label,
+.xtc-search-cruisefinder .form-label,
+.xtc-search-cruisefinder .control-label {
+    color: #222222 !important;
+}
+
+
+/* Formularfelder bleiben weiß */
+
+xtc-search-cruisefinder-top input,
+xtc-search-cruisefinder-top select,
+xtc-search-cruisefinder-top .form-control,
+xtc-search-cruisefinder-top .form-select {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    color: #222222 !important;
+    border: 1px solid #d9dde2 !important;
+}
+
+
+/* =========================================================
+   SUCHBUTTON GOLD
+   ========================================================= */
+
+.xtc-search-cruisefinder-button,
+button.xtc-search-cruisefinder-button,
+.btn.xtc-search-cruisefinder-button,
+xtc-search-cruisefinder-top .btn-primary,
+xtc-search-cruisefinder-top .btn-success {
+    background: #614d09 !important;
+    background-color: #614d09 !important;
+    border-color: #614d09 !important;
+    color: #ffffff !important;
+}
+
+.xtc-search-cruisefinder-button:hover,
+button.xtc-search-cruisefinder-button:hover,
+.btn.xtc-search-cruisefinder-button:hover {
+    background: #796313 !important;
+    background-color: #796313 !important;
+    border-color: #796313 !important;
+}
+
+
+/* =========================================================
+   PROZESSLEISTE
+   SUCHE → ANGEBOT → KABINE → REISENDE → BUCHUNG
+   ========================================================= */
+
+
+/* aktive Schritte Gold */
+
+.steps .active,
+.step.active,
+.wizard .active,
+.nav-wizard .active,
+[class*="wizard"] .active,
+[class*="step"] .active {
+    background: #614d09 !important;
+    background-color: #614d09 !important;
+    color: #ffffff !important;
+    border-color: #614d09 !important;
+}
+
+
+/* nicht aktive Schritte hellgrau */
+
+.steps .step:not(.active),
+.step:not(.active),
+.nav-wizard li:not(.active),
+[class*="wizard"] li:not(.active) {
+    background: #eeeeee !important;
+    background-color: #eeeeee !important;
+    color: #666666 !important;
+    border-color: #eeeeee !important;
+}
+
+
+/* =========================================================
+   BLAUE PFEILE ENTFERNEN
+   ========================================================= */
+
+/*
+   CruiseCompass erzeugt die Pfeile sehr wahrscheinlich
+   über :before / :after und border-left-color.
+*/
+
+.steps li::after,
+.steps li:after,
+.steps .step::after,
+.steps .step:after,
+
+.step::after,
+.step:after,
+
+.wizard li::after,
+.wizard li:after,
+
+.nav-wizard li::after,
+.nav-wizard li:after,
+
+[class*="wizard"] li::after,
+[class*="wizard"] li:after,
+
+[class*="step"]::after,
+[class*="step"]:after {
+    border-left-color: #eeeeee !important;
+}
+
+
+/* Pfeil hinter aktivem Gold-Schritt ebenfalls grau */
+
+.steps li.active::after,
+.steps li.active:after,
+.steps .active::after,
+.steps .active:after,
+
+.step.active::after,
+.step.active:after,
+
+.wizard li.active::after,
+.wizard li.active:after,
+
+.nav-wizard li.active::after,
+.nav-wizard li.active:after,
+
+[class*="wizard"] .active::after,
+[class*="wizard"] .active:after {
+    border-left-color: #eeeeee !important;
+}
+
+
+/* Falls CruiseCompass den Pfeil über border-color erzeugt */
+
+.steps li::before,
+.steps li:before,
+.step::before,
+.step:before,
+.wizard li::before,
+.wizard li:before,
+.nav-wizard li::before,
+.nav-wizard li:before {
+    border-left-color: #ffffff !important;
+}
+
+
+/* =========================================================
+   AKTIVER TAB "ÜBERSICHT"
+   NAVY ENTFERNEN
+   ========================================================= */
+
+.nav-tabs .nav-link.active,
+.nav-tabs li.active > a,
+.nav-tabs .active a {
+    background: #614d09 !important;
+    background-color: #614d09 !important;
+    border-color: #614d09 !important;
+    color: #ffffff !important;
+}
+
+
+/* =========================================================
+   ALLE ÜBRIGEN AKTIVEN BLAUEN ELEMENTE → GOLD
+   ========================================================= */
+
+.list-group-item.active,
+.page-item.active .page-link,
+.dropdown-item.active,
+.dropdown-item:active,
+.badge-primary,
+.badge-info,
+.progress-bar {
+    background: #614d09 !important;
+    background-color: #614d09 !important;
+    border-color: #614d09 !important;
+    color: #ffffff !important;
+}
+
+
+/* =========================================================
+   RESTLICHE NAVY / PRIMARY FLÄCHEN HELL
+   ========================================================= */
+
+.card-header.bg-primary,
+.panel-primary > .panel-heading,
+.alert-primary {
+    background: #f4f4f4 !important;
+    background-color: #f4f4f4 !important;
+    color: #222222 !important;
+    border-color: #dddddd !important;
+}
