@@ -1,4 +1,4 @@
-﻿/* =========================================================
+/* =========================================================
    SEALECTED Voyages – CruiseCompass IBE
    ========================================================= */
 
@@ -28,24 +28,75 @@ a {
 
 
 /* =========================================================
-   SUCHBEREICH
+   SUCHBEREICH – NAVY STATT BLAU
    ========================================================= */
 
-xtc-search-cruisefinder-top {
-    border-radius: 10px !important;
+/* Hauptcontainer der Kreuzfahrtsuche */
+xtc-search-cruisefinder-top,
+.xtc-search-cruisefinder-top,
+xtc-search-cruisefinder,
+.xtc-search-cruisefinder,
+.xtc-search-cruisefinder-container,
+.xtc-search-cruisefinder-header {
+    background: var(--sealected-navy) !important;
+    background-color: var(--sealected-navy) !important;
 }
 
-xtc-search-cruisefinder-title {
-    color: var(--sealected-navy) !important;
+
+/* Bootstrap-Primary-Farben innerhalb der Suchbox überschreiben */
+xtc-search-cruisefinder-top .bg-primary,
+xtc-search-cruisefinder .bg-primary,
+.xtc-search-cruisefinder-top .bg-primary,
+.xtc-search-cruisefinder .bg-primary,
+.xtc-search-cruisefinder-container .bg-primary,
+.xtc-search-cruisefinder-container.bg-primary,
+.xtc-search-cruisefinder-top.bg-primary,
+.xtc-search-cruisefinder.bg-primary {
+    background: var(--sealected-navy) !important;
+    background-color: var(--sealected-navy) !important;
 }
 
 
-/* Hauptbutton "Suchen" */
+/* direkte Untercontainer */
+xtc-search-cruisefinder-top > div,
+.xtc-search-cruisefinder-top > div,
+xtc-search-cruisefinder > div,
+.xtc-search-cruisefinder > div {
+    background-color: var(--sealected-navy) !important;
+}
+
+
+/* Überschrift */
+xtc-search-cruisefinder-title,
+.xtc-search-cruisefinder-title {
+    background: transparent !important;
+    background-color: transparent !important;
+    color: var(--sealected-white) !important;
+}
+
+
+/* Labels im dunklen Suchbereich */
+xtc-search-cruisefinder-top label,
+xtc-search-cruisefinder label,
+.xtc-search-cruisefinder-top label,
+.xtc-search-cruisefinder label,
+.xtc-search-cruisefinder-top .control-label,
+.xtc-search-cruisefinder .control-label,
+.xtc-search-cruisefinder-top .form-label,
+.xtc-search-cruisefinder .form-label {
+    color: var(--sealected-white) !important;
+}
+
+
+/* =========================================================
+   SUCHBUTTON
+   ========================================================= */
 
 .xtc-search-cruisefinder-button,
 button.xtc-search-cruisefinder-button,
 .btn.xtc-search-cruisefinder-button {
     background: var(--sealected-gold) !important;
+    background-color: var(--sealected-gold) !important;
     border-color: var(--sealected-gold) !important;
     color: var(--sealected-white) !important;
     border-radius: 7px !important;
@@ -56,6 +107,7 @@ button.xtc-search-cruisefinder-button,
 button.xtc-search-cruisefinder-button:hover,
 .btn.xtc-search-cruisefinder-button:hover {
     background: var(--sealected-gold-hover) !important;
+    background-color: var(--sealected-gold-hover) !important;
     border-color: var(--sealected-gold-hover) !important;
     color: var(--sealected-white) !important;
 }
@@ -143,7 +195,7 @@ button.xtc-search-cruisefinder-button:hover,
 
 
 /* =========================================================
-   "REISEDETAILS"
+   REISEDETAILS
    ========================================================= */
 
 .xtc-search-offer-collapse {
@@ -172,7 +224,6 @@ button.xtc-search-offer-button {
     border-color: var(--sealected-gold) !important;
     color: var(--sealected-white) !important;
     font-weight: 600 !important;
-
     margin: 0 !important;
     box-shadow: none !important;
 }
@@ -180,83 +231,63 @@ button.xtc-search-offer-button {
 
 /* =========================================================
    ANGEBOT PRÜFEN + PFEIL
-   Fix für überlappenden Dropdown-Button
    ========================================================= */
 
 .xtc-search-offer-footer .btn-group {
     display: inline-flex !important;
     align-items: stretch !important;
     vertical-align: middle !important;
-
     border-radius: 7px !important;
     overflow: hidden !important;
-
     margin: 0 !important;
     padding: 0 !important;
 }
 
 
 /* linker Hauptbutton */
-
 .xtc-search-offer-footer .btn-group .xtc-search-offer-button {
     background: var(--sealected-gold) !important;
     border: 1px solid var(--sealected-gold) !important;
     border-radius: 7px 0 0 7px !important;
-
     color: var(--sealected-white) !important;
-
     margin: 0 !important;
     position: relative !important;
-
     z-index: 2 !important;
 }
 
 
 /* rechter Pfeilbutton */
-
 .xtc-search-offer-footer .btn-group > .dropdown-toggle,
 .xtc-search-offer-footer .btn-group > button:last-child,
 .xtc-search-offer-footer .btn-group > .btn:last-child {
     background: var(--sealected-gold) !important;
     border: 1px solid var(--sealected-gold) !important;
     border-left: 1px solid rgba(255,255,255,0.28) !important;
-
     color: var(--sealected-white) !important;
-
     width: 43px !important;
     min-width: 43px !important;
-
     padding: 0 !important;
     margin: 0 !important;
-
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
-
     border-radius: 0 7px 7px 0 !important;
-
     position: relative !important;
     left: 0 !important;
-
     z-index: 3 !important;
-
     box-shadow: none !important;
 }
 
 
 /* Pfeil selbst */
-
 .xtc-search-offer-footer .dropdown-toggle::after {
     margin: 0 !important;
-
     border-top-color: var(--sealected-white) !important;
-
     vertical-align: middle !important;
 }
 
 
-/* Hover beide Teile */
-
+/* Hover */
 .xtc-search-offer-footer .btn-group:hover .xtc-search-offer-button,
 .xtc-search-offer-footer .btn-group:hover > .dropdown-toggle,
 .xtc-search-offer-footer .btn-group:hover > button:last-child,
@@ -288,8 +319,7 @@ button.xtc-search-offer-button {
 
 
 /* =========================================================
-   GRÜNER STANDARD-BUTTON / OK
-   ebenfalls SEALECTED Gold
+   STANDARD / OK BUTTON
    ========================================================= */
 
 .btn-success {
@@ -343,39 +373,4 @@ button.xtc-search-offer-button {
         width: 40px !important;
         min-width: 40px !important;
     }
-
-}
-/* =========================================================
-   SEALECTED – Suchbox statt CruiseCompass-Blau
-   ========================================================= */
-
-/* Linker oberer Suchbereich */
-xtc-search-cruisefinder-top,
-.xtc-search-cruisefinder-top,
-[class*="cruisefinder-top"] {
-    background: #182536 !important;
-    background-color: #182536 !important;
-}
-
-/* Überschrift Kreuzfahrtsuche */
-xtc-search-cruisefinder-title,
-.xtc-search-cruisefinder-title,
-[class*="cruisefinder-title"] {
-    background: #182536 !important;
-    background-color: #182536 !important;
-    color: #ffffff !important;
-}
-
-/* Labels im oberen Suchbereich */
-xtc-search-cruisefinder-top label,
-.xtc-search-cruisefinder-top .control-label,
-.xtc-search-cruisefinder-top .form-label {
-    color: #ffffff !important;
-}
-
-/* Falls CruiseCompass den Hintergrund auf einem inneren Container setzt */
-xtc-search-cruisefinder-top > div,
-xtc-search-cruisefinder-top .card,
-xtc-search-cruisefinder-top .card-body {
-    background-color: #182536 !important;
 }
