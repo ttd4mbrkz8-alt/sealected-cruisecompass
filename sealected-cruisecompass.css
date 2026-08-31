@@ -4,14 +4,14 @@
 
 :root {
     --sealected-navy: #182536;
-    --sealected-hover: #24384f;
+    --sealected-gold: #614d09;
+    --sealected-gold-hover: #796313;
     --sealected-text: #182536;
     --sealected-muted: #6f7782;
     --sealected-border: #e3e7eb;
     --sealected-light: #f7f8fa;
     --sealected-white: #ffffff;
 }
-
 
 /* ==========================================================
    ALLGEMEIN
@@ -553,4 +553,49 @@ h6 {
         margin-top:
             4px !important;
     }
+}
+/* ==========================================================
+   SEALECTED GOLD ACCENTS
+   ========================================================== */
+
+.xtc-search-cruisefinder-button {
+    background: var(--sealected-gold) !important;
+    border-color: var(--sealected-gold) !important;
+    color: #ffffff !important;
+}
+
+.xtc-search-cruisefinder-button:hover,
+.xtc-search-cruisefinder-button:focus {
+    background: var(--sealected-gold-hover) !important;
+    border-color: var(--sealected-gold-hover) !important;
+}
+
+.xtc-search-offer-button {
+    background: var(--sealected-gold) !important;
+    border-color: var(--sealected-gold) !important;
+    color: #ffffff !important;
+}
+
+.xtc-search-offer-button:hover,
+.xtc-search-offer-button:focus {
+    background: var(--sealected-gold-hover) !important;
+    border-color: var(--sealected-gold-hover) !important;
+}
+
+.pagination .page-item.active .page-link,
+.page-item.active .page-link {
+    background: var(--sealected-gold) !important;
+    border-color: var(--sealected-gold) !important;
+    color: #ffffff !important;
+}
+
+[data-controller="offer"] .xt-date .xt-month {
+    background: var(--seallected-gold, #614d09) !important;
+    color: #ffffff !important;
+}
+
+.dropdown-menu .btn-success {
+    background: var(--sealected-gold) !important;
+    border-color: var(--sealected-gold) !important;
+    color: #ffffff !important;
 }
