@@ -739,3 +739,124 @@ a.btn[class*="info"] {
     }
 
 }
+/* =========================================================
+   SEALECTED – BREADCRUMB / BUCHUNGSLEISTE
+   ========================================================= */
+
+#xt-breadcrumb {
+    width: 100% !important;
+    display: flex !important;
+    gap: 0 !important;
+}
+
+
+/* Grundstil aller Schritte */
+
+#xt-breadcrumb .btn {
+    position: relative !important;
+    flex: 1 1 0 !important;
+
+    border-radius: 0 !important;
+    border: 0 !important;
+
+    box-shadow: none !important;
+
+    font-weight: 500 !important;
+}
+
+
+/* Aktive / bereits erreichte Schritte = Gold */
+
+#xt-breadcrumb .btn-primary {
+    background: #614d09 !important;
+    background-color: #614d09 !important;
+
+    border-color: #614d09 !important;
+
+    color: #ffffff !important;
+}
+
+
+/* Hover */
+
+#xt-breadcrumb .btn-primary:hover,
+#xt-breadcrumb .btn-primary:focus {
+    background: #796313 !important;
+    background-color: #796313 !important;
+
+    border-color: #796313 !important;
+
+    color: #ffffff !important;
+}
+
+
+/* Noch nicht aktive Schritte = sehr hell */
+
+#xt-breadcrumb .btn-light,
+#xt-breadcrumb .btn-light.disabled {
+    background: #f3f3f3 !important;
+    background-color: #f3f3f3 !important;
+
+    color: #666666 !important;
+
+    opacity: 1 !important;
+}
+
+
+/* =========================================================
+   BLAUE PFEILE KOMPLETT ENTFERNEN
+   ========================================================= */
+
+/* äußerer Pfeil */
+
+#xt-breadcrumb .btn:not(:last-child)::after,
+#xt-breadcrumb .btn:not(:last-child):after {
+    border-left-color: #f3f3f3 !important;
+
+    border-top-color: transparent !important;
+    border-bottom-color: transparent !important;
+}
+
+
+/* innere Trennkante */
+
+#xt-breadcrumb .btn:not(:last-child)::before,
+#xt-breadcrumb .btn:not(:last-child):before {
+    border-left-color: #ffffff !important;
+
+    border-top-color: transparent !important;
+    border-bottom-color: transparent !important;
+}
+
+
+/* WICHTIG:
+   Auch Pfeile hinter einem GOLDENEN Schritt
+   ausdrücklich hellgrau statt blau */
+
+#xt-breadcrumb .btn-primary:not(:last-child)::after,
+#xt-breadcrumb .btn-primary:not(:last-child):after {
+    border-left-color: #f3f3f3 !important;
+}
+
+
+/* weiße Zwischenkante */
+
+#xt-breadcrumb .btn-primary:not(:last-child)::before,
+#xt-breadcrumb .btn-primary:not(:last-child):before {
+    border-left-color: #ffffff !important;
+}
+
+
+/* =========================================================
+   Falls CruiseCompass den Pfeil über border-left selbst setzt
+   ========================================================= */
+
+#xt-breadcrumb > a::after,
+#xt-breadcrumb > button::after {
+    border-left-color: #f3f3f3 !important;
+}
+
+#xt-breadcrumb > a::before,
+#xt-breadcrumb > button::before {
+    border-left-color: #ffffff !important;
+}
