@@ -1,0 +1,556 @@
+﻿/* ==========================================================
+   SEALECTED Voyages – CruiseCompass Theme v1
+   ========================================================== */
+
+:root {
+    --sealected-navy: #182536;
+    --sealected-hover: #24384f;
+    --sealected-text: #182536;
+    --sealected-muted: #6f7782;
+    --sealected-border: #e3e7eb;
+    --sealected-light: #f7f8fa;
+    --sealected-white: #ffffff;
+}
+
+
+/* ==========================================================
+   ALLGEMEIN
+   ========================================================== */
+
+body {
+    color: var(--sealected-text);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--sealected-text);
+    font-weight: 600;
+}
+
+
+/* ==========================================================
+   CRUISE FINDER / SUCHBEREICH
+   ========================================================== */
+
+#xt-cruisefinder-top,
+.xtc-search-cruisefinder-top {
+    background: var(--sealected-white) !important;
+    border: 1px solid var(--sealected-border) !important;
+    border-radius: 12px !important;
+    padding: 18px !important;
+    box-shadow: 0 5px 20px rgba(24, 37, 54, 0.07) !important;
+}
+
+
+/* Überschrift im Suchbereich */
+
+.xtc-search-cruisefinder-title {
+    color: var(--sealected-text) !important;
+    font-weight: 600 !important;
+}
+
+
+/* Labels */
+
+#xt-cruisefinder-top label,
+.xtc-search-cruisefinder-top label {
+    color: var(--sealected-text) !important;
+    font-weight: 500 !important;
+    margin-bottom: 6px !important;
+}
+
+
+/* ==========================================================
+   FORMULARFELDER
+   ========================================================== */
+
+#xt-cruisefinder-top .form-control,
+#xt-cruisefinder-top .form-select,
+.xtc-search-cruisefinder-top .form-control,
+.xtc-search-cruisefinder-top .form-select {
+    min-height: 44px !important;
+
+    background-color: var(--sealected-white) !important;
+
+    border: 1px solid var(--sealected-border) !important;
+    border-radius: 8px !important;
+
+    color: var(--sealected-text) !important;
+
+    box-shadow: none !important;
+}
+
+
+/* Formularfelder bei Fokus */
+
+#xt-cruisefinder-top .form-control:focus,
+#xt-cruisefinder-top .form-select:focus,
+.xtc-search-cruisefinder-top .form-control:focus,
+.xtc-search-cruisefinder-top .form-select:focus {
+    border-color: var(--sealected-navy) !important;
+
+    box-shadow:
+        0 0 0 3px rgba(24, 37, 54, 0.10) !important;
+}
+
+
+/* ==========================================================
+   SEARCH BUTTON
+   ========================================================== */
+
+.xtc-search-cruisefinder-button {
+    background: var(--sealected-navy) !important;
+    border-color: var(--sealected-navy) !important;
+
+    color: var(--sealected-white) !important;
+
+    border-radius: 8px !important;
+
+    min-height: 44px !important;
+
+    font-weight: 600 !important;
+
+    box-shadow: none !important;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease !important;
+}
+
+
+/* Search Button Hover */
+
+.xtc-search-cruisefinder-button:hover,
+.xtc-search-cruisefinder-button:focus {
+    background: var(--sealected-hover) !important;
+    border-color: var(--sealected-hover) !important;
+
+    color: var(--sealected-white) !important;
+
+    transform: translateY(-1px);
+}
+
+
+/* ==========================================================
+   DROPDOWN MENÜS
+   ========================================================== */
+
+.dropdown-menu {
+    background: var(--sealected-white) !important;
+
+    border: 1px solid var(--sealected-border) !important;
+
+    border-radius: 10px !important;
+
+    padding: 8px !important;
+
+    box-shadow:
+        0 12px 30px rgba(24, 37, 54, 0.14) !important;
+}
+
+
+/* Suchfeld innerhalb Dropdown */
+
+.dropdown-menu .form-control {
+    border: 1px solid var(--sealected-border) !important;
+
+    border-radius: 8px !important;
+
+    box-shadow: none !important;
+}
+
+
+/* Dropdown Suchfeld Fokus */
+
+.dropdown-menu .form-control:focus {
+    border-color: var(--sealected-navy) !important;
+
+    box-shadow:
+        0 0 0 3px rgba(24, 37, 54, 0.10) !important;
+}
+
+
+/* Einzelne Dropdown Einträge */
+
+.dropdown-menu .dropdown-item {
+    padding: 9px 10px !important;
+
+    border-radius: 7px !important;
+
+    color: var(--sealected-text) !important;
+}
+
+
+/* Dropdown Hover */
+
+.dropdown-menu .dropdown-item:hover,
+.dropdown-menu .dropdown-item:focus {
+    background: var(--sealected-light) !important;
+
+    color: var(--sealected-text) !important;
+}
+
+
+/* OK Button im Dropdown */
+
+.dropdown-menu .btn-success {
+    background: var(--sealected-navy) !important;
+
+    border-color: var(--sealected-navy) !important;
+
+    color: var(--sealected-white) !important;
+
+    border-radius: 7px !important;
+}
+
+
+/* OK Button Hover */
+
+.dropdown-menu .btn-success:hover,
+.dropdown-menu .btn-success:focus {
+    background: var(--sealected-hover) !important;
+
+    border-color: var(--sealected-hover) !important;
+}
+
+
+/* ==========================================================
+   REISEERGEBNIS / ANGEBOTSKARTE
+   ========================================================== */
+
+[data-controller="offer"].list-group-item {
+    background: var(--sealected-white) !important;
+
+    border: 1px solid var(--sealected-border) !important;
+
+    border-radius: 12px !important;
+
+    margin-bottom: 20px !important;
+
+    padding: 18px !important;
+
+    overflow: hidden !important;
+
+    box-shadow:
+        0 6px 24px rgba(24, 37, 54, 0.08) !important;
+}
+
+
+/* Trennlinie unter Titel */
+
+[data-controller="offer"] > .row.border-bottom {
+    border-bottom:
+        1px solid var(--sealected-border) !important;
+
+    padding-bottom: 10px !important;
+}
+
+
+/* ==========================================================
+   REISETITEL
+   ========================================================== */
+
+[data-controller="offer"] h3 {
+    color: var(--sealected-text) !important;
+
+    font-size: 1.35rem !important;
+
+    line-height: 1.25 !important;
+
+    font-weight: 600 !important;
+}
+
+
+/* ==========================================================
+   SCHIFFSBILD
+   ========================================================== */
+
+[data-controller="offer"] .ratio img {
+    border-radius: 10px !important;
+}
+
+
+/* ==========================================================
+   REEDEREI LOGO
+   ========================================================== */
+
+[data-controller="offer"] .xt-provider-logo {
+    max-height: 48px !important;
+
+    object-fit: contain !important;
+}
+
+
+/* ==========================================================
+   HAUPTPREIS
+   ========================================================== */
+
+[data-controller="offer"] [data-offer-target="price"] {
+    color: var(--sealected-text) !important;
+}
+
+
+/* Preis groß */
+
+[data-controller="offer"] [data-offer-target="price"] .h1 {
+    color: var(--sealected-navy) !important;
+
+    font-size: 1.7rem !important;
+
+    font-weight: 700 !important;
+}
+
+
+/* ==========================================================
+   KABINENPREISE
+   ========================================================== */
+
+[data-controller="offer"] .fw-bold {
+    color: var(--sealected-text) !important;
+
+    font-weight: 600 !important;
+}
+
+
+/* ==========================================================
+   DATUM / DATE BADGE
+   ========================================================== */
+
+[data-controller="offer"] .xt-date {
+    background: var(--sealected-white) !important;
+
+    border:
+        1px solid var(--sealected-border) !important;
+
+    border-radius: 8px !important;
+
+    overflow: hidden !important;
+}
+
+
+/* Monatsanzeige */
+
+[data-controller="offer"] .xt-date .xt-month {
+    background:
+        var(--sealected-navy) !important;
+
+    color:
+        var(--sealected-white) !important;
+}
+
+
+/* ==========================================================
+   FOOTER DER ANGEBOTSKARTE
+   ========================================================== */
+
+.xtc-search-offer-footer {
+    background:
+        var(--sealected-light) !important;
+
+    border-top:
+        1px solid var(--sealected-border) !important;
+
+    margin-left: -18px !important;
+    margin-right: -18px !important;
+    margin-bottom: -18px !important;
+
+    padding:
+        12px 18px !important;
+}
+
+
+/* ==========================================================
+   TRIP DETAILS BUTTON
+   ========================================================== */
+
+.xtc-search-offer-collapse {
+    background:
+        transparent !important;
+
+    border:
+        1px solid var(--sealected-border) !important;
+
+    color:
+        var(--sealected-text) !important;
+
+    border-radius:
+        8px !important;
+
+    font-weight:
+        500 !important;
+
+    box-shadow:
+        none !important;
+}
+
+
+/* Trip Details Hover */
+
+.xtc-search-offer-collapse:hover,
+.xtc-search-offer-collapse:focus {
+    background:
+        var(--sealected-white) !important;
+
+    border-color:
+        #cdd3da !important;
+
+    color:
+        var(--sealected-text) !important;
+}
+
+
+/* ==========================================================
+   CHECK OFFER BUTTON
+   ========================================================== */
+
+.xtc-search-offer-button {
+    background:
+        var(--sealected-navy) !important;
+
+    border-color:
+        var(--sealected-navy) !important;
+
+    color:
+        var(--sealected-white) !important;
+
+    border-radius:
+        8px !important;
+
+    font-weight:
+        600 !important;
+
+    padding:
+        9px 17px !important;
+
+    box-shadow:
+        none !important;
+
+    text-decoration:
+        none !important;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease !important;
+}
+
+
+/* Check Offer Hover */
+
+.xtc-search-offer-button:hover,
+.xtc-search-offer-button:focus {
+    background:
+        var(--sealected-hover) !important;
+
+    border-color:
+        var(--sealected-hover) !important;
+
+    color:
+        var(--sealected-white) !important;
+
+    transform:
+        translateY(-1px);
+}
+
+
+/* ==========================================================
+   PAGINATION
+   ========================================================== */
+
+.pagination .page-link,
+.page-link {
+    color:
+        var(--sealected-text) !important;
+
+    border-color:
+        var(--sealected-border) !important;
+
+    box-shadow:
+        none !important;
+}
+
+
+/* Aktive Seite */
+
+.pagination .page-item.active .page-link,
+.page-item.active .page-link {
+    background:
+        var(--sealected-navy) !important;
+
+    border-color:
+        var(--sealected-navy) !important;
+
+    color:
+        var(--sealected-white) !important;
+}
+
+
+/* ==========================================================
+   ALLGEMEINE PRIMARY BUTTONS
+   Nur als SEALECTED-Fallback
+   ========================================================== */
+
+.btn-primary {
+    background-color:
+        var(--sealected-navy) !important;
+
+    border-color:
+        var(--sealected-navy) !important;
+}
+
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color:
+        var(--sealected-hover) !important;
+
+    border-color:
+        var(--sealected-hover) !important;
+}
+
+
+/* ==========================================================
+   MOBILE OPTIMIERUNG
+   ========================================================== */
+
+@media (max-width: 767px) {
+
+    [data-controller="offer"].list-group-item {
+        padding:
+            14px !important;
+
+        border-radius:
+            10px !important;
+    }
+
+
+    [data-controller="offer"] h3 {
+        font-size:
+            1.15rem !important;
+    }
+
+
+    .xtc-search-offer-footer {
+        margin-left:
+            -14px !important;
+
+        margin-right:
+            -14px !important;
+
+        margin-bottom:
+            -14px !important;
+
+        padding:
+            10px 14px !important;
+    }
+
+
+    .xtc-search-offer-button,
+    .xtc-search-offer-collapse {
+        margin-top:
+            4px !important;
+    }
+}
