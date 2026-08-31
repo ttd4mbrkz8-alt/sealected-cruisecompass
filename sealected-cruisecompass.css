@@ -345,3 +345,37 @@ button.xtc-search-offer-button {
     }
 
 }
+/* =========================================================
+   SEALECTED – Suchbox statt CruiseCompass-Blau
+   ========================================================= */
+
+/* Linker oberer Suchbereich */
+xtc-search-cruisefinder-top,
+.xtc-search-cruisefinder-top,
+[class*="cruisefinder-top"] {
+    background: #182536 !important;
+    background-color: #182536 !important;
+}
+
+/* Überschrift Kreuzfahrtsuche */
+xtc-search-cruisefinder-title,
+.xtc-search-cruisefinder-title,
+[class*="cruisefinder-title"] {
+    background: #182536 !important;
+    background-color: #182536 !important;
+    color: #ffffff !important;
+}
+
+/* Labels im oberen Suchbereich */
+xtc-search-cruisefinder-top label,
+.xtc-search-cruisefinder-top .control-label,
+.xtc-search-cruisefinder-top .form-label {
+    color: #ffffff !important;
+}
+
+/* Falls CruiseCompass den Hintergrund auf einem inneren Container setzt */
+xtc-search-cruisefinder-top > div,
+xtc-search-cruisefinder-top .card,
+xtc-search-cruisefinder-top .card-body {
+    background-color: #182536 !important;
+}
