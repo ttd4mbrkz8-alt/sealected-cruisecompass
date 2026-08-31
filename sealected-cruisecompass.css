@@ -1,26 +1,31 @@
 /* =========================================================
-   SEALECTED VOYAGES
-   CruiseCompass – Clean White & Gold Theme
+   SEALECTED VOYAGES – CRUISECOMPASS THEME
+   Clean White + Gold
    ========================================================= */
 
 :root {
     --sv-gold: #614d09;
     --sv-gold-hover: #796313;
+    --sv-gold-soft: #a69a72;
 
     --sv-text: #182536;
-    --sv-muted: #69727d;
+    --sv-muted: #68717d;
 
     --sv-white: #ffffff;
     --sv-soft: #f8f8f8;
+    --sv-soft-2: #f2f2f2;
     --sv-border: #dfe3e7;
 
+    /* Bootstrap-Farben */
     --bs-primary: #614d09 !important;
     --bs-primary-rgb: 97, 77, 9 !important;
+    --bs-info: #614d09 !important;
+    --bs-info-rgb: 97, 77, 9 !important;
 }
 
 
 /* =========================================================
-   SCHRIFT
+   TYPOGRAFIE
    ========================================================= */
 
 html,
@@ -32,24 +37,17 @@ textarea,
 .form-control,
 .form-select,
 .btn,
-.dropdown-menu {
-    font-family:
-        Arial,
-        "Helvetica Neue",
-        Helvetica,
-        sans-serif !important;
+.dropdown-menu,
+.card,
+.panel {
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif !important;
 }
 
 html,
 body {
-    background: #ffffff !important;
+    background: var(--sv-white) !important;
     color: var(--sv-text) !important;
 }
-
-
-/* =========================================================
-   NORMALE TEXTE / LINKS
-   ========================================================= */
 
 a {
     color: var(--sv-text) !important;
@@ -62,8 +60,77 @@ a:focus {
 
 
 /* =========================================================
-   LINKER BEREICH KREUZFAHRTSUCHE
-   KOMPLETT WEISS
+   FORMULARFELDER
+   ========================================================= */
+
+.form-control,
+.form-select,
+select,
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+input[type="tel"] {
+    background: var(--sv-white) !important;
+    color: var(--sv-text) !important;
+
+    border: 1px solid var(--sv-border) !important;
+    border-radius: 5px !important;
+
+    box-shadow: none !important;
+}
+
+.form-control:focus,
+.form-select:focus,
+select:focus,
+input:focus {
+    border-color: var(--sv-gold) !important;
+    box-shadow: 0 0 0 2px rgba(97, 77, 9, 0.10) !important;
+}
+
+
+/* =========================================================
+   STANDARD-BUTTONS
+   ========================================================= */
+
+.btn-primary,
+.btn-info,
+.btn-success,
+button.btn-primary,
+button.btn-info,
+button.btn-success,
+a.btn-primary,
+a.btn-info,
+a.btn-success {
+    background: var(--sv-gold) !important;
+    background-color: var(--sv-gold) !important;
+
+    border-color: var(--sv-gold) !important;
+
+    color: #ffffff !important;
+    box-shadow: none !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active,
+.btn-info:hover,
+.btn-info:focus,
+.btn-info:active,
+.btn-success:hover,
+.btn-success:focus,
+.btn-success:active {
+    background: var(--sv-gold-hover) !important;
+    background-color: var(--sv-gold-hover) !important;
+
+    border-color: var(--sv-gold-hover) !important;
+
+    color: #ffffff !important;
+}
+
+
+/* =========================================================
+   CRUISECOMPASS KREUZFAHRTSUCHE
    ========================================================= */
 
 xtc-search-cruisefinder-top,
@@ -72,25 +139,27 @@ xtc-search-cruisefinder,
 .xtc-search-cruisefinder,
 .xtc-search-cruisefinder-container,
 .xtc-search-cruisefinder-header {
-    background: #ffffff !important;
-    background-color: #ffffff !important;
+    background: var(--sv-white) !important;
+    background-color: var(--sv-white) !important;
+
     color: var(--sv-text) !important;
 
     border-color: var(--sv-border) !important;
 }
 
 
-/* innere Bereiche ebenfalls weiß */
+/* innere Suchbereiche */
 
 xtc-search-cruisefinder-top > div,
 .xtc-search-cruisefinder-top > div,
 xtc-search-cruisefinder > div,
 .xtc-search-cruisefinder > div {
-    background-color: #ffffff !important;
+    background: var(--sv-white) !important;
+    background-color: var(--sv-white) !important;
 }
 
 
-/* Überschrift Kreuzfahrtsuche */
+/* Suchüberschrift */
 
 xtc-search-cruisefinder-title,
 .xtc-search-cruisefinder-title {
@@ -114,88 +183,12 @@ xtc-search-cruisefinder label,
 
 
 /* =========================================================
-   ERWEITERTE SUCHE
+   SUCHEN-BUTTON
    ========================================================= */
-
-.xtc-search-cruisefinder-extended,
-.xtc-search-cruisefinder-filter {
-    background: #ffffff !important;
-    background-color: #ffffff !important;
-    border-color: var(--sv-border) !important;
-    color: var(--sv-text) !important;
-}
-
-
-/* Akkordeonbereiche wie Reisende / Schiff / Route */
-
-.accordion-button,
-.xtc-search-filter-title,
-.card-header {
-    background: #f7f7f7 !important;
-    color: var(--sv-text) !important;
-    border-color: var(--sv-border) !important;
-}
-
-.accordion-button:not(.collapsed) {
-    background: #f7f7f7 !important;
-    color: var(--sv-text) !important;
-}
-
-
-/* =========================================================
-   FORMULARFELDER
-   ========================================================= */
-
-.form-control,
-.form-select,
-select,
-input[type="text"],
-input[type="email"],
-input[type="number"],
-input[type="date"],
-input[type="tel"] {
-    background: #ffffff !important;
-
-    color: var(--sv-text) !important;
-
-    border:
-        1px solid var(--sv-border) !important;
-
-    border-radius: 5px !important;
-
-    box-shadow: none !important;
-}
-
-
-.form-control:focus,
-.form-select:focus,
-select:focus,
-input:focus {
-    border-color: var(--sv-gold) !important;
-
-    box-shadow:
-        0 0 0 2px rgba(97,77,9,.10) !important;
-}
-
-
-/* =========================================================
-   GOLDENE BUTTONS
-   ========================================================= */
-
-.btn-primary,
-.btn-info,
-.btn-success,
-
-button.btn-primary,
-button.btn-info,
-button.btn-success,
-
-a.btn-primary,
-a.btn-info,
-a.btn-success,
 
 .xtc-search-cruisefinder-button,
-.xtc-search-offer-button {
+button.xtc-search-cruisefinder-button,
+.btn.xtc-search-cruisefinder-button {
     background: var(--sv-gold) !important;
     background-color: var(--sv-gold) !important;
 
@@ -203,37 +196,29 @@ a.btn-success,
 
     color: #ffffff !important;
 
+    font-weight: 600 !important;
+
     box-shadow: none !important;
 }
 
-
-.btn-primary:hover,
-.btn-primary:focus,
-.btn-info:hover,
-.btn-info:focus,
-.btn-success:hover,
-.btn-success:focus,
-
 .xtc-search-cruisefinder-button:hover,
-.xtc-search-offer-button:hover {
+button.xtc-search-cruisefinder-button:hover,
+.btn.xtc-search-cruisefinder-button:hover {
     background: var(--sv-gold-hover) !important;
     background-color: var(--sv-gold-hover) !important;
 
     border-color: var(--sv-gold-hover) !important;
-
-    color: #ffffff !important;
 }
 
 
-/* =========================================================
-   ZWEITER SUCHEN BUTTON
-   ========================================================= */
+/* Suchbutton mit Lupe */
 
 .input-group .btn-primary,
 .input-group .btn-info,
 .input-group .btn-success,
 .input-group-append .btn-primary,
-.input-group-append .btn-info {
+.input-group-append .btn-info,
+.input-group-append .btn-success {
     background: var(--sv-gold) !important;
     background-color: var(--sv-gold) !important;
 
@@ -244,39 +229,69 @@ a.btn-success,
 
 
 /* =========================================================
-   SUCHERGEBNISKARTEN
+   ERWEITERTE SUCHE
+   ========================================================= */
+
+.xtc-search-cruisefinder-extended,
+.xtc-search-cruisefinder-filter {
+    background: var(--sv-white) !important;
+    background-color: var(--sv-white) !important;
+
+    color: var(--sv-text) !important;
+
+    border-color: var(--sv-border) !important;
+}
+
+
+/* Filter / Akkordeon */
+
+.accordion-button,
+.xtc-search-filter-title,
+.card-header {
+    background: var(--sv-soft) !important;
+    background-color: var(--sv-soft) !important;
+
+    color: var(--sv-text) !important;
+
+    border-color: var(--sv-border) !important;
+}
+
+.accordion-button:not(.collapsed) {
+    background: var(--sv-soft) !important;
+    color: var(--sv-text) !important;
+
+    box-shadow: none !important;
+}
+
+
+/* =========================================================
+   SUCHERGEBNISSE
    ========================================================= */
 
 [data-controller="offer"].list-group-item {
-    background: #ffffff !important;
+    background: var(--sv-white) !important;
 
-    border:
-        1px solid var(--sv-border) !important;
-
+    border: 1px solid var(--sv-border) !important;
     border-radius: 10px !important;
 
     overflow: hidden !important;
 
     margin-bottom: 16px !important;
 
-    box-shadow:
-        0 2px 8px rgba(24,37,54,.04) !important;
+    box-shadow: 0 2px 8px rgba(24, 37, 54, 0.04) !important;
 }
-
 
 [data-controller="offer"].list-group-item:hover {
-    box-shadow:
-        0 5px 16px rgba(24,37,54,.08) !important;
+    box-shadow: 0 5px 16px rgba(24, 37, 54, 0.08) !important;
 }
 
 
-/* Footer einer Ergebniskarte */
+/* Angebotsfooter */
 
 .xtc-search-offer-footer {
     background: #fafafa !important;
 
-    border-top:
-        1px solid var(--sv-border) !important;
+    border-top: 1px solid var(--sv-border) !important;
 }
 
 
@@ -292,6 +307,8 @@ a.btn-success,
 .xt-date .xt-month,
 .xt-month {
     background: var(--sv-gold) !important;
+    background-color: var(--sv-gold) !important;
+
     color: #ffffff !important;
 }
 
@@ -301,29 +318,46 @@ a.btn-success,
    ========================================================= */
 
 .xtc-search-offer-collapse {
-    background: #ffffff !important;
+    background: var(--sv-white) !important;
 
     color: var(--sv-text) !important;
 
-    border:
-        1px solid var(--sv-border) !important;
+    border: 1px solid var(--sv-border) !important;
 
     box-shadow: none !important;
 }
 
 .xtc-search-offer-collapse:hover {
-    background: #f8f8f8 !important;
+    background: var(--sv-soft) !important;
+
     color: var(--sv-gold) !important;
 }
 
 
 /* =========================================================
-   ANGEBOT PRÜFEN + PFEIL
+   ANGEBOT PRÜFEN
    ========================================================= */
+
+.xtc-search-offer-button,
+button.xtc-search-offer-button,
+a.xtc-search-offer-button {
+    background: var(--sv-gold) !important;
+    background-color: var(--sv-gold) !important;
+
+    border-color: var(--sv-gold) !important;
+
+    color: #ffffff !important;
+
+    font-weight: 600 !important;
+
+    box-shadow: none !important;
+}
+
+
+/* Angebot prüfen + rechter Pfeil */
 
 .xtc-search-offer-footer .btn-group {
     display: inline-flex !important;
-
     align-items: stretch !important;
 
     overflow: hidden !important;
@@ -331,34 +365,19 @@ a.btn-success,
     border-radius: 5px !important;
 }
 
-
-.xtc-search-offer-footer
-.btn-group
-.xtc-search-offer-button {
-    background: var(--sv-gold) !important;
-
-    border-color: var(--sv-gold) !important;
-
-    color: #ffffff !important;
-
+.xtc-search-offer-footer .btn-group .xtc-search-offer-button {
     margin: 0 !important;
 
-    border-radius:
-        5px 0 0 5px !important;
+    border-radius: 5px 0 0 5px !important;
 }
 
+.xtc-search-offer-footer .btn-group > .dropdown-toggle,
+.xtc-search-offer-footer .btn-group > button:last-child,
+.xtc-search-offer-footer .btn-group > .btn:last-child {
+    background: var(--sv-gold-soft) !important;
+    background-color: var(--sv-gold-soft) !important;
 
-.xtc-search-offer-footer
-.btn-group > .dropdown-toggle,
-
-.xtc-search-offer-footer
-.btn-group > button:last-child,
-
-.xtc-search-offer-footer
-.btn-group > .btn:last-child {
-    background: #9c9270 !important;
-
-    border-color: #9c9270 !important;
+    border-color: var(--sv-gold-soft) !important;
 
     color: #ffffff !important;
 
@@ -369,19 +388,15 @@ a.btn-success,
     margin: 0 !important;
 
     display: inline-flex !important;
-
     align-items: center !important;
     justify-content: center !important;
 
-    border-radius:
-        0 5px 5px 0 !important;
+    border-radius: 0 5px 5px 0 !important;
 
     box-shadow: none !important;
 }
 
-
-.xtc-search-offer-footer
-.dropdown-toggle::after {
+.xtc-search-offer-footer .dropdown-toggle::after {
     border-top-color: #ffffff !important;
 }
 
@@ -391,170 +406,56 @@ a.btn-success,
    ========================================================= */
 
 .page-link {
-    background: #ffffff !important;
+    background: var(--sv-white) !important;
 
     color: var(--sv-text) !important;
 
     border-color: var(--sv-border) !important;
 }
 
-
 .page-link:hover {
-    background: #f8f8f8 !important;
+    background: var(--sv-soft) !important;
+
     color: var(--sv-gold) !important;
 }
 
-
 .page-item.active .page-link {
     background: var(--sv-gold) !important;
-
-    border-color: var(--sv-gold) !important;
-
-    color: #ffffff !important;
-}
-
-
-/* =========================================================
-   BUCHUNGSSTRECKE
-   SUCHE / ANGEBOT / KABINE / REISENDE / BUCHUNG
-   ========================================================= */
-
-
-/* aktive Schritte Gold */
-
-.nav-wizard > li.active > a,
-.nav-wizard > li.active > a:hover,
-.nav-wizard > li.active > a:focus,
-
-.wizard > li.active > a,
-.steps > li.active > a,
-
-.step.active,
-.steps .active,
-.wizard .active {
-    background: var(--sv-gold) !important;
-
     background-color: var(--sv-gold) !important;
 
-    color: #ffffff !important;
-
     border-color: var(--sv-gold) !important;
-}
 
-
-/* nicht aktive Schritte */
-
-.nav-wizard > li > a,
-.wizard > li > a,
-.steps > li > a {
-    background: #f3f3f3 !important;
-
-    background-color: #f3f3f3 !important;
-
-    color: #666666 !important;
+    color: #ffffff !important;
 }
 
 
 /* =========================================================
-   PFEILE DER BUCHUNGSNAVIGATION
-   KEIN BLAU
-   ========================================================= */
-
-
-/* äußere Pfeile weiß */
-
-.nav-wizard > li > a::before,
-.nav-wizard > li > a:before,
-
-.wizard > li > a::before,
-.wizard > li > a:before,
-
-.steps > li > a::before,
-.steps > li > a:before {
-    border-left-color: #ffffff !important;
-}
-
-
-/* Pfeile zwischen inaktiven Schritten */
-
-.nav-wizard > li > a::after,
-.nav-wizard > li > a:after,
-
-.wizard > li > a::after,
-.wizard > li > a:after,
-
-.steps > li > a::after,
-.steps > li > a:after {
-    border-left-color: #f3f3f3 !important;
-}
-
-
-/* Pfeil nach aktivem Schritt bewusst WEISS */
-
-.nav-wizard > li.active > a::after,
-.nav-wizard > li.active > a:after,
-
-.wizard > li.active > a::after,
-.wizard > li.active > a:after,
-
-.steps > li.active > a::after,
-.steps > li.active > a:after {
-    border-left-color: #ffffff !important;
-}
-
-
-/* weitere mögliche CruiseCompass Wizard-Strukturen */
-
-[class*="wizard"] li::after,
-[class*="wizard"] li:after,
-
-[class*="steps"] li::after,
-[class*="steps"] li:after {
-    border-left-color: #f3f3f3 !important;
-}
-
-
-[class*="wizard"] li.active::after,
-[class*="wizard"] li.active:after,
-
-[class*="steps"] li.active::after,
-[class*="steps"] li.active:after {
-    border-left-color: #ffffff !important;
-}
-
-
-/* =========================================================
-   TABS
-   Übersicht / Route / Schiff / Bildergalerie ...
+   DETAILSEITE
+   TABS: Übersicht / Route / Schiff / ...
    ========================================================= */
 
 .nav-tabs {
-    background: #ffffff !important;
+    background: var(--sv-white) !important;
 
-    border-color:
-        var(--sv-border) !important;
+    border-color: var(--sv-border) !important;
 }
 
-
 .nav-tabs .nav-link {
-    background: #ffffff !important;
+    background: var(--sv-white) !important;
 
     color: var(--sv-text) !important;
 
     border-color: transparent !important;
 }
 
-
 .nav-tabs .nav-link:hover {
     color: var(--sv-gold) !important;
 }
-
 
 .nav-tabs .nav-link.active,
 .nav-tabs li.active > a,
 .nav-tabs .active a {
     background: var(--sv-gold) !important;
-
     background-color: var(--sv-gold) !important;
 
     color: #ffffff !important;
@@ -571,7 +472,6 @@ a.btn-success,
 .list-group-item.active:hover,
 .list-group-item.active:focus {
     background: var(--sv-gold) !important;
-
     background-color: var(--sv-gold) !important;
 
     border-color: var(--sv-gold) !important;
@@ -581,18 +481,16 @@ a.btn-success,
 
 
 /* =========================================================
-   ANGEBOT PRÜFEN AUF DETAILSEITE
+   DETAILSEITE ANGEBOT PRÜFEN
    ========================================================= */
 
 [class*="offer"] .btn-primary,
 [class*="offer"] .btn-info,
 [class*="offer"] .btn-success,
-
 [class*="angebot"] .btn-primary,
 [class*="angebot"] .btn-info,
 [class*="angebot"] .btn-success {
     background: var(--sv-gold) !important;
-
     background-color: var(--sv-gold) !important;
 
     border-color: var(--sv-gold) !important;
@@ -602,32 +500,142 @@ a.btn-success,
 
 
 /* =========================================================
-   PANELS / KARTEN DETAILSEITE
+   KARTEN / PANELS
    ========================================================= */
 
 .card,
 .panel {
-    background: #ffffff !important;
+    background: var(--sv-white) !important;
 
-    border-color:
-        var(--sv-border) !important;
+    border-color: var(--sv-border) !important;
 
     box-shadow: none !important;
 }
-
 
 .card-header,
 .panel-heading,
 .card-header.bg-primary,
 .panel-primary > .panel-heading {
     background: #fafafa !important;
-
     background-color: #fafafa !important;
 
     color: var(--sv-text) !important;
 
-    border-color:
-        var(--sv-border) !important;
+    border-color: var(--sv-border) !important;
+}
+
+
+/* =========================================================
+   CRUISECOMPASS BREADCRUMB
+   Suche / Angebot / Kabine / Reisende / Buchung
+   ========================================================= */
+
+#xt-breadcrumb {
+    display: flex !important;
+
+    width: 100% !important;
+
+    gap: 2px !important;
+
+    background: var(--sv-white) !important;
+
+    overflow: visible !important;
+}
+
+
+/* Buttons */
+
+#xt-breadcrumb > .btn {
+    position: relative !important;
+
+    flex: 1 1 0 !important;
+
+    margin: 0 !important;
+
+    border: 0 !important;
+    border-radius: 0 !important;
+
+    box-shadow: none !important;
+
+    background-image: none !important;
+
+    font-weight: 500 !important;
+}
+
+
+/* =========================================================
+   BREADCRUMB-PFEILE KOMPLETT ENTFERNEN
+   ========================================================= */
+
+#xt-breadcrumb > .btn::before,
+#xt-breadcrumb > .btn::after,
+#xt-breadcrumb > .btn:before,
+#xt-breadcrumb > .btn:after,
+
+#xt-breadcrumb > a::before,
+#xt-breadcrumb > a::after,
+#xt-breadcrumb > a:before,
+#xt-breadcrumb > a:after,
+
+#xt-breadcrumb > button::before,
+#xt-breadcrumb > button::after,
+#xt-breadcrumb > button:before,
+#xt-breadcrumb > button:after {
+    content: none !important;
+
+    display: none !important;
+
+    width: 0 !important;
+    height: 0 !important;
+
+    border: 0 !important;
+
+    border-top: 0 !important;
+    border-right: 0 !important;
+    border-bottom: 0 !important;
+    border-left: 0 !important;
+
+    background: none !important;
+    background-image: none !important;
+
+    clip-path: none !important;
+
+    transform: none !important;
+}
+
+
+/* erreichte Schritte */
+
+#xt-breadcrumb > .btn-primary,
+#xt-breadcrumb > a.btn-primary {
+    background: var(--sv-gold) !important;
+    background-color: var(--sv-gold) !important;
+
+    color: #ffffff !important;
+
+    border-color: var(--sv-gold) !important;
+}
+
+#xt-breadcrumb > .btn-primary:hover,
+#xt-breadcrumb > a.btn-primary:hover {
+    background: var(--sv-gold-hover) !important;
+    background-color: var(--sv-gold-hover) !important;
+
+    color: #ffffff !important;
+}
+
+
+/* noch nicht aktive Schritte */
+
+#xt-breadcrumb > .btn-light,
+#xt-breadcrumb > .btn-light.disabled,
+#xt-breadcrumb > button.btn-light {
+    background: var(--sv-soft-2) !important;
+    background-color: var(--sv-soft-2) !important;
+
+    color: #666666 !important;
+
+    opacity: 1 !important;
 }
 
 
@@ -636,28 +644,23 @@ a.btn-success,
    ========================================================= */
 
 .dropdown-menu {
-    background: #ffffff !important;
+    background: var(--sv-white) !important;
 
-    border:
-        1px solid var(--sv-border) !important;
+    border: 1px solid var(--sv-border) !important;
 
-    box-shadow:
-        0 5px 18px rgba(24,37,54,.08) !important;
+    box-shadow: 0 5px 18px rgba(24, 37, 54, 0.08) !important;
 }
-
 
 .dropdown-item {
     color: var(--sv-text) !important;
 }
 
-
 .dropdown-item:hover,
 .dropdown-item:focus {
-    background: #f8f8f8 !important;
+    background: var(--sv-soft) !important;
 
     color: var(--sv-gold) !important;
 }
-
 
 .dropdown-item.active,
 .dropdown-item:active {
@@ -668,7 +671,7 @@ a.btn-success,
 
 
 /* =========================================================
-   CHECKBOX / RADIO
+   CHECKBOXEN
    ========================================================= */
 
 .form-check-input:checked {
@@ -683,47 +686,54 @@ a.btn-success,
    ========================================================= */
 
 .progress-bar {
-    background:
-        var(--sv-gold) !important;
+    background: var(--sv-gold) !important;
 }
 
 
 /* =========================================================
-   MODAL
+   MODALS
    ========================================================= */
 
 .modal-header,
 .modal-header.bg-primary,
 .modal-header.bg-info {
-    background: #ffffff !important;
+    background: var(--sv-white) !important;
 
     color: var(--sv-text) !important;
 
-    border-bottom:
-        1px solid var(--sv-border) !important;
+    border-bottom: 1px solid var(--sv-border) !important;
 }
 
 
 /* =========================================================
-   BLAUE BOOTSTRAP BUTTONS ALS LETZTE SICHERUNG
+   BOOTSTRAP PRIMARY / INFO ALS LETZTE SICHERUNG
    ========================================================= */
+
+.bg-primary,
+.bg-info {
+    background-color: var(--sv-gold) !important;
+}
+
+.text-primary,
+.text-info {
+    color: var(--sv-gold) !important;
+}
+
+.border-primary,
+.border-info {
+    border-color: var(--sv-gold) !important;
+}
 
 button[class*="primary"],
 a.btn[class*="primary"],
-
 button[class*="info"],
 a.btn[class*="info"] {
-    background:
-        var(--sv-gold) !important;
+    background: var(--sv-gold) !important;
+    background-color: var(--sv-gold) !important;
 
-    background-color:
-        var(--sv-gold) !important;
+    border-color: var(--sv-gold) !important;
 
-    border-color:
-        var(--sv-gold) !important;
-
-    color:
-        #ffffff !important;
+    color: #ffffff !important;
 }
 
 
@@ -734,129 +744,16 @@ a.btn[class*="info"] {
 @media (max-width: 767px) {
 
     [data-controller="offer"].list-group-item {
-        border-radius:
-            7px !important;
+        border-radius: 7px !important;
     }
 
-}
-/* =========================================================
-   SEALECTED – BREADCRUMB / BUCHUNGSLEISTE
-   ========================================================= */
+    #xt-breadcrumb {
+        gap: 1px !important;
+    }
 
-#xt-breadcrumb {
-    width: 100% !important;
-    display: flex !important;
-    gap: 0 !important;
-}
-
-
-/* Grundstil aller Schritte */
-
-#xt-breadcrumb .btn {
-    position: relative !important;
-    flex: 1 1 0 !important;
-
-    border-radius: 0 !important;
-    border: 0 !important;
-
-    box-shadow: none !important;
-
-    font-weight: 500 !important;
-}
-
-
-/* Aktive / bereits erreichte Schritte = Gold */
-
-#xt-breadcrumb .btn-primary {
-    background: #614d09 !important;
-    background-color: #614d09 !important;
-
-    border-color: #614d09 !important;
-
-    color: #ffffff !important;
-}
-
-
-/* Hover */
-
-#xt-breadcrumb .btn-primary:hover,
-#xt-breadcrumb .btn-primary:focus {
-    background: #796313 !important;
-    background-color: #796313 !important;
-
-    border-color: #796313 !important;
-
-    color: #ffffff !important;
-}
-
-
-/* Noch nicht aktive Schritte = sehr hell */
-
-#xt-breadcrumb .btn-light,
-#xt-breadcrumb .btn-light.disabled {
-    background: #f3f3f3 !important;
-    background-color: #f3f3f3 !important;
-
-    color: #666666 !important;
-
-    opacity: 1 !important;
-}
-
-
-/* =========================================================
-   BLAUE PFEILE KOMPLETT ENTFERNEN
-   ========================================================= */
-
-/* äußerer Pfeil */
-
-#xt-breadcrumb .btn:not(:last-child)::after,
-#xt-breadcrumb .btn:not(:last-child):after {
-    border-left-color: #f3f3f3 !important;
-
-    border-top-color: transparent !important;
-    border-bottom-color: transparent !important;
-}
-
-
-/* innere Trennkante */
-
-#xt-breadcrumb .btn:not(:last-child)::before,
-#xt-breadcrumb .btn:not(:last-child):before {
-    border-left-color: #ffffff !important;
-
-    border-top-color: transparent !important;
-    border-bottom-color: transparent !important;
-}
-
-
-/* WICHTIG:
-   Auch Pfeile hinter einem GOLDENEN Schritt
-   ausdrücklich hellgrau statt blau */
-
-#xt-breadcrumb .btn-primary:not(:last-child)::after,
-#xt-breadcrumb .btn-primary:not(:last-child):after {
-    border-left-color: #f3f3f3 !important;
-}
-
-
-/* weiße Zwischenkante */
-
-#xt-breadcrumb .btn-primary:not(:last-child)::before,
-#xt-breadcrumb .btn-primary:not(:last-child):before {
-    border-left-color: #ffffff !important;
-}
-
-
-/* =========================================================
-   Falls CruiseCompass den Pfeil über border-left selbst setzt
-   ========================================================= */
-
-#xt-breadcrumb > a::after,
-#xt-breadcrumb > button::after {
-    border-left-color: #f3f3f3 !important;
-}
-
-#xt-breadcrumb > a::before,
-#xt-breadcrumb > button::before {
-    border-left-color: #ffffff !important;
+    #xt-breadcrumb > .btn {
+        font-size: 12px !important;
+        padding-left: 5px !important;
+        padding-right: 5px !important;
+    }
 }
