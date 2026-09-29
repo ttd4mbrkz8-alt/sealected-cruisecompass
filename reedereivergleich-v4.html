@@ -1,0 +1,666 @@
+<!-- =========================================================
+SEALECTED VOYAGES – REEDEREI-VERGLEICH (v4)
+Einbindung: Webador HTML-Element, alles in einer Datei.
+
+SEO-VORGABEN FÜR WEBADOR (Seiteneinstellungen):
+Seitentitel: Reedereien vergleichen: Welche Kreuzfahrt passt zu dir? | SEALECTED
+Meta-Beschreibung: 24 Reedereien im direkten Vergleich: Luxus, Schiffsgröße, Inklusivleistungen, Suiten, Reisedauer und Reiseziele. Mit Experteneinschätzung von Fabian Meyer.
+Canonical: https://www.sealected.de/reedereien/reedereien-vergleich  (an die echte URL anpassen, auch unten im JSON-LD)
+Primäre Suchintentionen: Reedereien vergleichen, Kreuzfahrt Reederei Vergleich, welche Reederei passt zu mir, Luxus Reedereien Vergleich, Kreuzfahrt für Erstkreuzfahrer.
+Keine zusätzliche H1 außerhalb dieses Blocks ergänzen.
+
+BILDER: Alle Bilder sollten als eigene Webador-Uploads (primary.jwwb.nl) laufen.
+Noch extern (bitte hochladen und src ersetzen), markiert mit "EXTERN":
+Hero (explorajourneys.com), Seabourn, Hapag-Lloyd, Windstar, MSC Yacht Club,
+Mein Schiff, Virgin Voyages, Swan Hellenic, Variety, Aqua, Aman, Riverside.
+Fällt ein Bild aus, zeigt das Skript automatisch eine Navy-Fläche mit Namen.
+========================================================= -->
+
+<main class="rv" id="rv">
+<section class="rv-hero">
+<!-- EXTERN: Hero-Bild als eigenen Upload ersetzen -->
+<img src="https://dm.explorajourneys.com/is/image/ExploraProd/Explora_Conservatory_Pool_Drone_96_MASTER_Extended-2?fit=constrain&amp;fmt=webp&amp;hei=1300&amp;ts=1731331103957&amp;wid=1920" alt="Kreuzfahrtschiff auf dem Meer" fetchpriority="high">
+<div class="rv-shade"></div>
+<div class="rv-w rv-hero__in">
+<p class="rv-k rv-k--l">REEDEREIEN IM VERGLEICH</p>
+<h1>Welche Reederei passt zu dir?</h1>
+<p class="rv-lead">Wähle zwei oder drei Reedereien aus 24 Profilen. Du siehst sofort, wie sie sich bei Luxusniveau, Schiffsgröße und Inklusivleistungen unterscheiden, und für wen welche Reederei gemacht ist.</p>
+<a class="rv-btn" href="#rv-pick">Jetzt vergleichen</a>
+</div>
+</section>
+
+<section class="rv-sec" id="rv-pick">
+<div class="rv-w">
+<div class="rv-head">
+<p class="rv-k">SCHRITT 1</p>
+<h2>Wähle deine Favoriten</h2>
+<p>Ein Klick wählt eine Reederei aus, ein zweiter Klick nimmt sie wieder heraus. Mit den Filtern grenzt du die Auswahl nach Reisestil ein.</p>
+</div>
+<div class="rv-bar">
+<div class="rv-filters" id="rv-filters" role="group" aria-label="Filter">
+<button type="button" class="on" data-f="alle">Alle</button>
+<button type="button" data-f="luxus">Luxus</button>
+<button type="button" data-f="premium">Premium</button>
+<button type="button" data-f="yacht">Yacht</button>
+<button type="button" data-f="segel">Segel</button>
+<button type="button" data-f="expedition">Expedition</button>
+<button type="button" data-f="fluss">Fluss</button>
+</div>
+<input id="rv-search" type="search" placeholder="Reederei suchen …" aria-label="Reederei suchen">
+</div>
+<div class="rv-grid" id="rv-grid">
+<button type="button" class="rv-card" data-id="explora" data-f="luxus" aria-pressed="false"><span class="ph"><img src="https://primary.jwwb.nl/public/u/a/m/temp-cnqqifplvcfyvaemkqpb/explora-high.jpg?enable-io=true&amp;enable=upscale&amp;width=1200" alt="Explora Journeys" loading="lazy" referrerpolicy="no-referrer"></span><small>Luxus</small><strong>Explora Journeys</strong><span class="t">Moderner Lifestyle-Luxus mit Hotel- und Yachtgefühl.</span></button>
+<button type="button" class="rv-card" data-id="silversea" data-f="luxus" aria-pressed="false"><span class="ph"><img src="https://primary.jwwb.nl/public/u/a/m/temp-cnqqifplvcfyvaemkqpb/silver-high.jpg?enable-io=true&amp;enable=upscale&amp;width=900" alt="Silversea" loading="lazy" referrerpolicy="no-referrer"></span><small>Ultra-Luxus</small><strong>Silversea</strong><span class="t">Klassischer Ultra-Luxus mit Butler in allen Suiten.</span></button>
+<button type="button" class="rv-card" data-id="regent" data-f="luxus" aria-pressed="false"><span class="ph"><img src="https://primary.jwwb.nl/public/u/a/m/temp-cnqqifplvcfyvaemkqpb/spl-pool-deck_2024-07-10_14-37-37-scaled-high-htg7f3.jpg?enable-io=true&amp;enable=upscale&amp;width=900" alt="Regent Seven Seas Cruises" loading="lazy" referrerpolicy="no-referrer"></span><small>Ultra-Luxus</small><strong>Regent Seven Seas Cruises</strong><span class="t">Sehr umfassendes All-Inclusive inklusive vieler Ausflüge.</span></button>
+<!-- EXTERN: Bild ersetzen -->
+<button type="button" class="rv-card" data-id="seabourn" data-f="luxus yacht" aria-pressed="false"><span class="ph"><img src="https://thepointsguy.global.ssl.fastly.net/us/originals/2022/05/seabourn-quest-elba.jpg?width=828" alt="Seabourn" loading="lazy" referrerpolicy="no-referrer"></span><small>Luxus &amp; Yacht</small><strong>Seabourn</strong><span class="t">Intime Yachtatmosphäre und hochwertige Küche.</span></button>
+<button type="button" class="rv-card" data-id="oceania" data-f="premium" aria-pressed="false"><span class="ph"><img src="https://primary.jwwb.nl/public/u/a/m/temp-cnqqifplvcfyvaemkqpb/oc_o_marina_miami-jpg_2025-10-11_20-37-08-high-8hgzjg.jpg?enable-io=true&amp;enable=upscale&amp;width=1200" alt="Oceania Cruises" loading="lazy" referrerpolicy="no-referrer"></span><small>Upper Premium</small><strong>Oceania Cruises</strong><span class="t">Kulinarisch geprägt, ruhig und kultiviert.</span></button>
+<!-- EXTERN: Bild ersetzen -->
+<button type="button" class="rv-card" data-id="hapag" data-f="luxus expedition" aria-pressed="false"><span class="ph"><img src="https://www.hl-cruises.de/images/presse/fotoarchiv/europa%202/06_f1-EUROPA_2_Aussenmotiv.jpg" alt="Hapag-Lloyd Cruises" loading="lazy" referrerpolicy="no-referrer"></span><small>Luxus &amp; Expedition</small><strong>Hapag-Lloyd Cruises</strong><span class="t">Kleine Luxus- und Expeditionsschiffe, Deutsch und Englisch.</span></button>
+<!-- EXTERN: Bild ersetzen -->
+<button type="button" class="rv-card" data-id="windstar" data-f="yacht segel" aria-pressed="false"><span class="ph"><img src="https://www.theaureview.com/wp-content/uploads/2025/11/Windstar-Star-Breeze-Cruise-Ship.jpg" alt="Windstar Cruises" loading="lazy" referrerpolicy="no-referrer"></span><small>Yacht &amp; Segel</small><strong>Windstar Cruises</strong><span class="t">Kleine Motor- und Segelyachten, leger.</span></button>
+<button type="button" class="rv-card" data-id="seacloud" data-f="segel luxus yacht" aria-pressed="false"><span class="ph"><img src="https://primary.jwwb.nl/public/u/a/m/temp-cnqqifplvcfyvaemkqpb/scs_zo_017_iso-high.jpg?enable-io=true&amp;enable=upscale&amp;width=1000" alt="SEA CLOUD Cruises" loading="lazy" referrerpolicy="no-referrer"></span><small>Segel &amp; Luxus</small><strong>SEA CLOUD Cruises</strong><span class="t">Traditionelle Großsegler mit zweisprachiger Bordkultur.</span></button>
+<button type="button" class="rv-card" data-id="seadream" data-f="yacht luxus" aria-pressed="false"><span class="ph"><img src="https://primary.jwwb.nl/public/u/a/m/temp-cnqqifplvcfyvaemkqpb/caribbean-slide-04-web-seadream-yacht-club-high.jpg?enable-io=true&amp;enable=upscale&amp;width=1200" alt="SeaDream Yacht Club" loading="lazy" referrerpolicy="no-referrer"></span><small>Yacht</small><strong>SeaDream Yacht Club</strong><span class="t">Sehr kleine Yachten, clubartig und privat.</span></button>
+<button type="button" class="rv-card" data-id="emerald" data-f="yacht luxus" aria-pressed="false"><span class="ph"><img src="https://primary.jwwb.nl/public/u/a/m/temp-cnqqifplvcfyvaemkqpb/1_emerald-sakara-sets-sail-in-greece_6-august-2023-high-b5swrd.jpg?enable-io=true&amp;enable=upscale&amp;width=900" alt="Emerald Cruises" loading="lazy" referrerpolicy="no-referrer"></span><small>Luxusyacht</small><strong>Emerald Cruises</strong><span class="t">Moderne kleine Yachten mit aktivem Stil.</span></button>
+<button type="button" class="rv-card" data-id="scenic" data-f="luxus expedition yacht" aria-pressed="false"><span class="ph"><img src="https://primary.jwwb.nl/public/u/a/m/temp-cnqqifplvcfyvaemkqpb/07_drone_view_of_scenic_eclipse_cruising__the_gullet_january_29__2023_antarctica_in_depth_26_jan_to_6_feb__2023_by_pablo_bianco-1-high.jpg?enable-io=true&amp;enable=upscale&amp;width=1200" alt="Scenic Luxury Cruises" loading="lazy" referrerpolicy="no-referrer"></span><small>Luxus &amp; Expedition</small><strong>Scenic Luxury Cruises</strong><span class="t">Discovery Yachts: Ultra-Luxus trifft Expedition.</span></button>
+<button type="button" class="rv-card" data-id="ponant" data-f="luxus expedition yacht" aria-pressed="false"><span class="ph"><img src="https://primary.jwwb.nl/public/u/a/m/temp-cnqqifplvcfyvaemkqpb/selection_shooting_champlain_dumont_stmalo_18_23_04_2020-studioponant_margotsib-high.jpg?enable-io=true&amp;enable=upscale&amp;width=900" alt="PONANT" loading="lazy" referrerpolicy="no-referrer"></span><small>Luxus &amp; Expedition</small><strong>PONANT</strong><span class="t">Französischer Stil zwischen Yacht und Expedition.</span></button>
+<button type="button" class="rv-card" data-id="hx" data-f="expedition" aria-pressed="false"><span class="ph"><img src="https://primary.jwwb.nl/public/u/a/m/temp-cnqqifplvcfyvaemkqpb/crop_fe5_u8l0_3e033eb5-c81f-43b3-99b9-8d1b80fae238-high.jpg?enable-io=true&amp;enable=upscale&amp;width=900" alt="HX Expeditions" loading="lazy" referrerpolicy="no-referrer"></span><small>Expedition</small><strong>HX Expeditions</strong><span class="t">Expedition im Mittelpunkt: Natur und Wissen.</span></button>
+<button type="button" class="rv-card" data-id="silversea-expeditions" data-f="luxus expedition" aria-pressed="false"><span class="ph"><img src="https://primary.jwwb.nl/public/u/a/m/temp-cnqqifplvcfyvaemkqpb/ssc_sw_antarctica_lemaire_channel_20-high.jpg?enable-io=true&amp;enable=upscale&amp;width=1200" alt="Silversea Expeditions" loading="lazy" referrerpolicy="no-referrer"></span><small>Ultra-Luxus &amp; Expedition</small><strong>Silversea Expeditions</strong><span class="t">Silversea-Service auf echten Expeditionsrouten.</span></button>
+<button type="button" class="rv-card" data-id="celebrity" data-f="premium" aria-pressed="false"><span class="ph"><img src="https://primary.jwwb.nl/public/u/a/m/temp-cnqqifplvcfyvaemkqpb/share-image-high.jpg?enable-io=true&amp;enable=upscale&amp;width=1200" alt="Celebrity Cruises" loading="lazy" referrerpolicy="no-referrer"></span><small>Premium</small><strong>Celebrity Cruises</strong><span class="t">Modernes Premiumprodukt mit viel Auswahl.</span></button>
+<button type="button" class="rv-card" data-id="azamara" data-f="premium" aria-pressed="false"><span class="ph"><img src="https://primary.jwwb.nl/public/u/a/m/temp-cnqqifplvcfyvaemkqpb/azamara-high.jpg?enable-io=true&amp;enable=upscale&amp;width=900" alt="Azamara" loading="lazy" referrerpolicy="no-referrer"></span><small>Premium</small><strong>Azamara</strong><span class="t">Destinationsorientiert auf kleineren Schiffen.</span></button>
+<!-- EXTERN: Bild ersetzen -->
+<button type="button" class="rv-card" data-id="msc-yacht-club" data-f="premium luxus" aria-pressed="false"><span class="ph"><img src="https://eatsleepcruise.com/wp-content/uploads/2022/12/MSC-SEASCAPE-1-2048x1419.jpg.optimal.jpg" alt="MSC Yacht Club" loading="lazy" referrerpolicy="no-referrer"></span><small>Premium &amp; Luxus</small><strong>MSC Yacht Club</strong><span class="t">Privater Luxusbereich im großen MSC-Schiff.</span></button>
+<!-- EXTERN: Bild ersetzen -->
+<button type="button" class="rv-card" data-id="meinschiff" data-f="premium" aria-pressed="false"><span class="ph"><img src="https://www.kreuzfahrten.de/data/pictures/ship/tui-cruises-mein-schiff-7-5137-20250227-0.jpg" alt="Mein Schiff" loading="lazy" referrerpolicy="no-referrer"></span><small>Premium</small><strong>Mein Schiff</strong><span class="t">Deutschsprachiges Wohlfühlkonzept mit viel Inklusivem.</span></button>
+<!-- EXTERN: Bild ersetzen -->
+<button type="button" class="rv-card" data-id="virgin" data-f="premium" aria-pressed="false"><span class="ph"><img src="https://virginvoyages.imgix.net/dam/jcr%3Ac93e52a6-243e-431b-a4f8-30a8f95aeda4/Our%20Ships.png" alt="Virgin Voyages" loading="lazy" referrerpolicy="no-referrer"></span><small>Lifestyle Premium</small><strong>Virgin Voyages</strong><span class="t">Adults-only, modern, sozial und unkonventionell.</span></button>
+<!-- EXTERN: Bild ersetzen -->
+<button type="button" class="rv-card" data-id="swan" data-f="expedition" aria-pressed="false"><span class="ph"><img src="https://storage.yandexcloud.net/landing-massive-control/media/about-us-timeline-2022.jpg" alt="Swan Hellenic" loading="lazy" referrerpolicy="no-referrer"></span><small>Expedition</small><strong>Swan Hellenic</strong><span class="t">Boutique-Expedition mit ruhiger Atmosphäre.</span></button>
+<!-- EXTERN: Bild ersetzen -->
+<button type="button" class="rv-card" data-id="variety" data-f="yacht" aria-pressed="false"><span class="ph"><img src="https://a-us.storyblok.com/f/1005231/7360x4912/a121466fa9/variety-voyager.jpg" alt="Variety Cruises" loading="lazy" referrerpolicy="no-referrer"></span><small>Yacht</small><strong>Variety Cruises</strong><span class="t">Sehr kleine Schiffe, authentische Routen.</span></button>
+<!-- EXTERN: Bild ersetzen -->
+<button type="button" class="rv-card" data-id="aqua" data-f="luxus expedition yacht" aria-pressed="false"><span class="ph"><img src="https://d20knvk822eu5a.cloudfront.net/s3fs-public-optimized-mobile/2024-02/Aqua%20Nera_19.jpg.webp?format=auto&amp;quality=70&amp;width=2560" alt="Aqua Expeditions" loading="lazy" referrerpolicy="no-referrer"></span><small>Luxus &amp; Expedition</small><strong>Aqua Expeditions</strong><span class="t">Ultra-kleine Expeditionsschiffe in besonderen Regionen.</span></button>
+<!-- EXTERN: Bild ersetzen -->
+<button type="button" class="rv-card" data-id="aman" data-f="luxus yacht" aria-pressed="false"><span class="ph"><img src="https://images.ctfassets.net/b72tkjkb31yq/20sSWdDpNY8TOVTJEc5NIT/704d5c0025d5102b500529ea6415c339/Amangati_Marina_04-1890x1167px.jpg?fm=webp&amp;q=100&amp;w=3840" alt="Aman at Sea" loading="lazy" referrerpolicy="no-referrer"></span><small>Ultra-Luxus Yacht</small><strong>Aman at Sea</strong><span class="t">Aman-Hospitality auf einer 47-Suiten-Yacht, Start 2027.</span></button>
+<!-- EXTERN: Bild ersetzen -->
+<button type="button" class="rv-card" data-id="riverside" data-f="fluss luxus" aria-pressed="false"><span class="ph"><img src="https://riverside-cruises.com/assets/local/Mozart/_1024xAUTO_crop_center-center_none/13227/WBC_2_08.08.2022_Iron-Gate-1.webp?v=1780405520" alt="Riverside Luxury Cruises" loading="lazy" referrerpolicy="no-referrer"></span><small>Luxus-Fluss</small><strong>Riverside Luxury Cruises</strong><span class="t">All-Suite-Luxus auf europäischen Flüssen.</span></button>
+</div>
+<p id="rv-empty" hidden>Keine Reederei gefunden. Passe Filter oder Suche an.</p>
+</div>
+</section>
+
+<div class="rv-tray" role="status" aria-live="polite">
+<div class="rv-w rv-tray__in">
+<div class="rv-chips" id="rv-chips"><span>Noch nichts gewählt: wähle zwei oder drei Reedereien.</span></div>
+<div class="rv-tray__btns">
+<button type="button" class="rv-ghost" id="rv-reset">Zurücksetzen</button>
+<button type="button" class="rv-btn" id="rv-go" disabled>Vergleich ansehen</button>
+</div>
+</div>
+</div>
+
+<section class="rv-sec rv-soft" id="rv-out" hidden>
+<div class="rv-w">
+<div class="rv-head">
+<p class="rv-k">SCHRITT 2</p>
+<h2>Dein Vergleich</h2>
+<p id="rv-sum"></p>
+</div>
+<div class="rv-cols" id="rv-cols"></div>
+<p class="rv-note">Die Einschätzungen, Altersangaben und Gästeprofile sind Richtwerte und Erfahrungswerte von SEALECTED Voyages, keine offiziellen Zahlen der Reedereien. Schiffe, Routen und Tarife einer Reederei können abweichen. Maßgeblich sind immer die Leistungen der konkret gebuchten Reise.</p>
+</div>
+</section>
+
+<section class="rv-sec" id="rv-faq" aria-labelledby="rv-faq-title">
+<div class="rv-w rv-faq">
+<div class="rv-faq__head">
+<p class="rv-k">HÄUFIGE FRAGEN</p>
+<h2 id="rv-faq-title">Reedereien vergleichen: die wichtigsten Fragen</h2>
+</div>
+<div class="rv-acc">
+<details><summary>Welche Reederei passt zu mir?</summary><p>Das hängt vor allem von vier Punkten ab: gewünschtes Luxusniveau, Schiffsgröße, Bordsprache und wie viel im Reisepreis enthalten sein soll. Wer Ruhe, viel Raum und persönlichen Service sucht, ist bei kleinen Luxusreedereien richtig. Wer Abwechslung, Shows und ein großes Bordangebot möchte, fühlt sich eher auf einem Premium-Großschiff wohl.</p></details>
+<details><summary>Was ist der Unterschied zwischen Luxus- und Premium-Reedereien?</summary><p>Luxusreedereien wie Silversea, Regent Seven Seas oder Explora Journeys fahren meist mit kleineren Schiffen, bieten fast ausschließlich Suiten und schließen Getränke, Trinkgelder und WLAN meist ein. Premium-Reedereien wie Celebrity Cruises oder Mein Schiff haben größere Schiffe mit mehr Auswahl an Bord, Kabinen in vielen Kategorien und ein günstigeres Einstiegsniveau.</p></details>
+<details><summary>Bei welchen Reedereien wird an Bord Deutsch gesprochen?</summary><p>Deutsch ist Bordsprache bei Mein Schiff, Hapag-Lloyd Cruises (Deutsch und Englisch), SEA CLOUD Cruises und Riverside Luxury Cruises. Bei HX Expeditions gibt es je nach Reise deutschsprachige Betreuung. Die meisten internationalen Luxusreedereien sprechen an Bord Englisch.</p></details>
+<details><summary>Welche Reederei eignet sich für die erste Kreuzfahrt?</summary><p>Für Erstkreuzfahrer sind Reedereien mit einfachem Ankommen und viel Auswahl ideal, etwa Mein Schiff für deutschsprachige Gäste oder Celebrity Cruises. Wer von Anfang an Luxus möchte, findet mit Explora Journeys, Oceania Cruises oder Hapag-Lloyd Cruises einen unkomplizierten Einstieg.</p></details>
+<details><summary>Welche Reedereien haben das umfassendste All-Inclusive?</summary><p>Besonders viel ist bei Regent Seven Seas Cruises und Scenic enthalten, bei Regent sogar viele Landausflüge. Auch Silversea, Seabourn und Explora Journeys schließen Getränke, Trinkgelder und WLAN in der Regel ein. Maßgeblich ist immer der konkrete Tarif der gebuchten Reise.</p></details>
+<details><summary>Wie lange sollte eine Kreuzfahrt dauern?</summary><p>Für die erste Reise sind sieben Nächte ein guter Richtwert: genug Zeit zum Ankommen, aber überschaubar. Expeditionen in Arktis oder Antarktis dauern meist zehn bis einundzwanzig Nächte, Flusskreuzfahrten oft nur fünf bis acht. Im Vergleich siehst du die ideale Reisedauer für jede Reederei.</p></details>
+<details><summary>Sind die Bewertungen im Vergleich offizielle Angaben der Reedereien?</summary><p>Nein. Die Einschätzungen sind Richtwerte und Erfahrungswerte von SEALECTED Voyages. Sie helfen bei der Orientierung, ersetzen aber keine Prüfung der konkreten Reise, denn Schiffe, Routen und Tarife einer Reederei können sich deutlich unterscheiden.</p></details>
+<details><summary>Kannst du mich persönlich zu mehreren Reedereien beraten?</summary><p>Ja. Ich vergleiche für dich Schiffe, Routen, Suiten und enthaltene Leistungen der Reedereien, die zu dir passen, und vermittle auf Wunsch auch Flüge, Hotels und Transfers.</p></details>
+</div>
+</div>
+</section>
+
+<section class="rv-cta">
+<div class="rv-w">
+<h2>Favoriten gefunden?</h2>
+<p>Ich prüfe für dich Schiffe, Routen, Suiten und enthaltene Leistungen und melde mich persönlich mit einer passenden Auswahl.</p>
+<a class="rv-btn" href="https://www.sealected.de/kreuzfahrtberatung/beratungsanfrage">Unverbindlich beraten lassen</a>
+</div>
+</section>
+</main>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.sealected.de/reedereien/reedereien-vergleich#webpage",
+   "url": "https://www.sealected.de/reedereien/reedereien-vergleich",
+   "name": "Reedereien vergleichen: Welche Kreuzfahrt passt zu dir? | SEALECTED",
+   "description": "24 Reedereien im direkten Vergleich: Luxus, Schiffsgröße, Inklusivleistungen, Suiten, Reisedauer und Reiseziele. Mit Experteneinschätzung von Fabian Meyer.",
+   "inLanguage": "de-DE",
+   "isPartOf": {
+    "@id": "https://www.sealected.de/#website"
+   },
+   "author": {
+    "@type": "Person",
+    "name": "Fabian Meyer"
+   },
+   "publisher": {
+    "@id": "https://www.sealected.de/reedereien/reedereien-vergleich#agentur"
+   },
+   "mainEntity": {
+    "@id": "https://www.sealected.de/reedereien/reedereien-vergleich#reedereien"
+   }
+  },
+  {
+   "@type": "TravelAgency",
+   "@id": "https://www.sealected.de/reedereien/reedereien-vergleich#agentur",
+   "name": "SEALECTED Voyages",
+   "url": "https://www.sealected.de/",
+   "areaServed": [
+    "Deutschland",
+    "Österreich",
+    "Schweiz"
+   ],
+   "serviceType": [
+    "Kreuzfahrtberatung",
+    "Reederei-Vergleich",
+    "Luxus-Kreuzfahrtberatung"
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://www.sealected.de/reedereien/reedereien-vergleich#reedereien",
+   "name": "Reedereien im Vergleich",
+   "numberOfItems": 24,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Explora Journeys"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Silversea"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Regent Seven Seas Cruises"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Seabourn"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Oceania Cruises"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Hapag-Lloyd Cruises"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Windstar Cruises"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "SEA CLOUD Cruises"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "SeaDream Yacht Club"
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "name": "Emerald Cruises"
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "name": "Scenic Luxury Cruises"
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "name": "PONANT"
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "name": "HX Expeditions"
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "name": "Silversea Expeditions"
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "name": "Celebrity Cruises"
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "name": "Azamara"
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "name": "MSC Yacht Club"
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "name": "Mein Schiff"
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "name": "Virgin Voyages"
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "name": "Swan Hellenic"
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "name": "Variety Cruises"
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "name": "Aqua Expeditions"
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "name": "Aman at Sea"
+    },
+    {
+     "@type": "ListItem",
+     "position": 24,
+     "name": "Riverside Luxury Cruises"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.sealected.de/reedereien/reedereien-vergleich#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Welche Reederei passt zu mir?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Das hängt vor allem von vier Punkten ab: gewünschtes Luxusniveau, Schiffsgröße, Bordsprache und wie viel im Reisepreis enthalten sein soll. Wer Ruhe, viel Raum und persönlichen Service sucht, ist bei kleinen Luxusreedereien richtig. Wer Abwechslung, Shows und ein großes Bordangebot möchte, fühlt sich eher auf einem Premium-Großschiff wohl."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Was ist der Unterschied zwischen Luxus- und Premium-Reedereien?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Luxusreedereien wie Silversea, Regent Seven Seas oder Explora Journeys fahren meist mit kleineren Schiffen, bieten fast ausschließlich Suiten und schließen Getränke, Trinkgelder und WLAN meist ein. Premium-Reedereien wie Celebrity Cruises oder Mein Schiff haben größere Schiffe mit mehr Auswahl an Bord, Kabinen in vielen Kategorien und ein günstigeres Einstiegsniveau."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Bei welchen Reedereien wird an Bord Deutsch gesprochen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Deutsch ist Bordsprache bei Mein Schiff, Hapag-Lloyd Cruises (Deutsch und Englisch), SEA CLOUD Cruises und Riverside Luxury Cruises. Bei HX Expeditions gibt es je nach Reise deutschsprachige Betreuung. Die meisten internationalen Luxusreedereien sprechen an Bord Englisch."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Welche Reederei eignet sich für die erste Kreuzfahrt?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Für Erstkreuzfahrer sind Reedereien mit einfachem Ankommen und viel Auswahl ideal, etwa Mein Schiff für deutschsprachige Gäste oder Celebrity Cruises. Wer von Anfang an Luxus möchte, findet mit Explora Journeys, Oceania Cruises oder Hapag-Lloyd Cruises einen unkomplizierten Einstieg."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Welche Reedereien haben das umfassendste All-Inclusive?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Besonders viel ist bei Regent Seven Seas Cruises und Scenic enthalten, bei Regent sogar viele Landausflüge. Auch Silversea, Seabourn und Explora Journeys schließen Getränke, Trinkgelder und WLAN in der Regel ein. Maßgeblich ist immer der konkrete Tarif der gebuchten Reise."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wie lange sollte eine Kreuzfahrt dauern?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Für die erste Reise sind sieben Nächte ein guter Richtwert: genug Zeit zum Ankommen, aber überschaubar. Expeditionen in Arktis oder Antarktis dauern meist zehn bis einundzwanzig Nächte, Flusskreuzfahrten oft nur fünf bis acht. Im Vergleich siehst du die ideale Reisedauer für jede Reederei."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Sind die Bewertungen im Vergleich offizielle Angaben der Reedereien?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nein. Die Einschätzungen sind Richtwerte und Erfahrungswerte von SEALECTED Voyages. Sie helfen bei der Orientierung, ersetzen aber keine Prüfung der konkreten Reise, denn Schiffe, Routen und Tarife einer Reederei können sich deutlich unterscheiden."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kannst du mich persönlich zu mehreren Reedereien beraten?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Ich vergleiche für dich Schiffe, Routen, Suiten und enthaltene Leistungen der Reedereien, die zu dir passen, und vermittle auf Wunsch auch Flüge, Hotels und Transfers."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<style>
+.rv,.rv *{box-sizing:border-box}
+.rv{--navy:#182536;--gold:#614d09;--gh:#796313;--ink:#243142;--mut:#5d6876;--soft:#f4f6f7;--line:rgba(24,37,54,.14);position:relative;left:50%;width:100vw;max-width:none;margin-left:-50vw;margin-top:-48px;overflow:hidden;overflow:clip;color:var(--ink);background:#fff;font-family:"Maven Pro",Arial,Helvetica,sans-serif;font-size:16px;line-height:1.65}
+.rv h1,.rv h2,.rv h3,.rv p{margin-top:0}
+.rv h1,.rv h2,.rv h3{font-weight:400!important;line-height:1.15!important;color:var(--navy)!important}
+.rv h2{font-size:clamp(32px,4vw,52px)!important;margin-bottom:16px!important}
+.rv img{max-width:none}
+.rv-w{width:min(1500px,calc(100% - 72px));margin:0 auto}
+.rv-k{margin:0 0 12px;color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.18em}
+.rv-k--l{color:#dccb9d}
+.rv-hero{position:relative;min-height:560px;background:var(--navy);display:grid;align-items:center;isolation:isolate;overflow:hidden}
+.rv-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%;z-index:-2}
+.rv-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,24,39,.92),rgba(11,24,39,.7) 48%,rgba(11,24,39,.2))}
+.rv-hero__in{padding:80px 0}
+.rv .rv-hero h1{color:#fff!important;font-size:clamp(40px,5.4vw,74px)!important;letter-spacing:-.025em;max-width:1100px;margin:0 0 22px!important}
+.rv-lead{max-width:660px;color:rgba(255,255,255,.9);font-size:19px;margin-bottom:30px}
+.rv-btn{display:inline-flex;min-height:48px;align-items:center;justify-content:center;padding:12px 28px;border:1px solid var(--gold);border-radius:999px;background:var(--gold);color:#fff!important;font:700 15px/1.2 "Maven Pro",Arial,sans-serif;text-decoration:none!important;cursor:pointer;transition:background .2s,transform .2s}
+.rv-btn:hover{background:var(--gh);transform:translateY(-2px)}
+.rv-btn:disabled{opacity:.4;cursor:not-allowed;transform:none}
+.rv button:focus-visible,.rv a:focus-visible,.rv input:focus-visible{outline:3px solid rgba(97,77,9,.5);outline-offset:3px}
+.rv-sec{padding:88px 0}
+.rv-soft{background:var(--soft)}
+.rv-head{max-width:760px;margin-bottom:36px}
+.rv-head p:last-child{color:var(--mut);font-size:18px;margin:0}
+.rv-bar{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;margin-bottom:24px}
+.rv-filters{display:flex;flex-wrap:wrap;gap:8px}
+.rv-filters button{padding:9px 18px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--navy);font:600 14px "Maven Pro",Arial,sans-serif;cursor:pointer}
+.rv-filters button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+#rv-search{width:260px;max-width:100%;padding:10px 18px;border:1px solid var(--line);border-radius:999px;font:15px "Maven Pro",Arial,sans-serif}
+.rv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.rv-card{position:relative;display:flex;flex-direction:column;gap:5px;padding:0 0 20px;border:1px solid var(--line);background:#fff;text-align:left;font:inherit;color:var(--ink);cursor:pointer;overflow:hidden;transition:box-shadow .25s,transform .25s}
+.rv-card:hover{box-shadow:0 18px 40px rgba(24,37,54,.14);transform:translateY(-4px)}
+.rv-card[hidden]{display:none}
+.rv-card .ph{display:block;height:170px;margin-bottom:12px;background:#dfe4e6;overflow:hidden}
+.rv-card .ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.rv-card small,.rv-card strong,.rv-card .t{padding:0 20px}
+.rv-card small{color:var(--gold);font-size:13px;font-weight:700}
+.rv-card strong{color:var(--navy);font-size:21px;font-weight:500;line-height:1.2}
+.rv-card .t{color:var(--mut);font-size:14px;line-height:1.45}
+.rv-card.sel{border-color:var(--gold);box-shadow:inset 0 0 0 2px var(--gold);background:#fbf8ef}
+.rv-card.sel::after{content:"✓";position:absolute;top:12px;right:12px;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#fff;text-align:center;line-height:30px;font-size:16px}
+.rv-tray{position:sticky;bottom:0;z-index:20;background:var(--navy);color:#fff;box-shadow:0 -10px 30px rgba(24,37,54,.25)}
+.rv-tray__in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
+.rv-chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.rv-chips button{padding:7px 14px;border:1px solid #dccb9d;border-radius:999px;background:transparent;color:#fff;font:600 14px "Maven Pro",Arial,sans-serif;cursor:pointer}
+.rv-chips button::after{content:"  ×"}
+.rv-tray__btns{display:flex;gap:10px}
+.rv-ghost{padding:10px 20px;border:1px solid rgba(255,255,255,.4);border-radius:999px;background:transparent;color:#fff;font:600 14px "Maven Pro",Arial,sans-serif;cursor:pointer}
+.rv-cols{display:grid;grid-template-columns:repeat(var(--n,3),1fr);gap:18px;align-items:stretch}
+.rv-col{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold)}
+.rv-col .ph{height:200px;overflow:hidden;background:#dfe4e6}
+.rv-col .ph img{display:block;width:100%;height:100%;object-fit:cover}
+.rv-col .in{display:flex;flex-direction:column;flex:1;padding:28px 30px 30px}
+.rv-col h3{font-size:30px!important;margin-bottom:4px!important}
+.rv-col .cat{color:var(--gold);font-weight:700;font-size:14px;margin-bottom:22px}
+.rv-m{margin-bottom:16px}
+.rv-m div{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mut)}
+.rv-m b{color:var(--navy);font-weight:700}
+.rv-m i{display:block;height:8px;margin-top:6px;background:#e6eaee;border-radius:9px;overflow:hidden}
+.rv-m i u{display:block;height:100%;background:var(--gold);border-radius:9px}
+.rv-ek{margin:-6px 0 16px;color:var(--mut);font-size:14px;font-style:italic}
+.rv-row{padding-top:16px;margin-top:6px;border-top:1px solid var(--line);font-size:15px}
+.rv-row b{display:block;margin-bottom:3px;color:var(--navy);font-size:14px}
+.rv-yes{background:#f8f5ed;border-left:4px solid var(--gold);padding:16px 18px;margin:16px 0 0;font-size:16px;color:var(--navy)}
+.rv-yes b{display:block;color:var(--gold);font-size:14px;margin-bottom:4px}
+.rv-no{margin:12px 0 22px;padding:14px 18px;border-left:4px solid #8b96a2;background:var(--soft);font-size:15px;color:var(--mut)}
+.rv-no b{display:block;color:var(--navy);font-size:14px;margin-bottom:4px}
+.rv-col a{margin-top:auto;color:var(--gold)!important;font-weight:700;text-decoration:underline!important;text-underline-offset:3px}
+.rv-ph0{display:flex!important;align-items:center;justify-content:center;padding:12px;background:linear-gradient(125deg,var(--navy),#29415c)!important;color:#dccb9d;font-weight:700;letter-spacing:.08em;text-align:center;font-size:15px}
+.rv-grp{margin:22px 0 0;padding-top:14px;border-top:2px solid var(--navy);color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.16em}
+.rv-grp+.rv-row{border-top:0;margin-top:0;padding-top:10px}
+.rv-faq{display:grid;grid-template-columns:.65fr 1.35fr;gap:70px;align-items:start}
+.rv-faq__head{position:sticky;top:28px}
+.rv-acc{border-top:1px solid var(--line)}
+.rv-acc details{border-bottom:1px solid var(--line)}
+.rv-acc summary{position:relative;padding:22px 46px 22px 0;color:var(--navy);cursor:pointer;font-size:18px;font-weight:700;list-style:none}
+.rv-acc summary::-webkit-details-marker{display:none}
+.rv-acc summary::after{content:"+";position:absolute;top:20px;right:5px;color:var(--gold);font-size:25px;font-weight:400;line-height:1}
+.rv-acc details[open] summary::after{content:"−"}
+.rv-acc details p{max-width:780px;margin:0;padding:0 44px 22px 0;color:var(--mut)}
+.rv-note{margin:26px 0 0;padding-left:16px;border-left:3px solid var(--gold);color:var(--mut);font-size:14px}
+.rv-cta{padding:84px 0;text-align:center;background:linear-gradient(125deg,var(--navy),#29415c)}
+.rv .rv-cta h2{color:#fff!important}
+.rv-cta p{max-width:640px;margin:0 auto 26px;color:rgba(255,255,255,.8);font-size:18px}
+@media(max-width:1100px){.rv-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){.rv-cols{grid-template-columns:1fr}.rv-faq{grid-template-columns:1fr;gap:28px}.rv-faq__head{position:static}.rv-sec{padding:64px 0}}
+@media(max-width:680px){.rv-w{width:calc(100% - 28px)}.rv{margin-top:-38px}.rv-grid{grid-template-columns:repeat(2,1fr);gap:10px}.rv-card .ph{height:110px}.rv-card small,.rv-card strong,.rv-card .t{padding:0 12px}.rv-card strong{font-size:17px}.rv-card .t{font-size:13px}.rv-hero{min-height:620px}.rv-tray__in{padding:10px 0}.rv-tray__btns{width:100%}.rv-tray__btns .rv-btn{flex:1}.rv-col .in{padding:22px 20px}.rv-acc summary{font-size:17px}}
+@media(max-width:400px){.rv-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.rv *{transition:none!important}}
+</style>
+
+<script>
+(function(){
+'use strict';
+/* id|Luxus 1-5|Größe 1-5 (1=sehr klein)|Inklusiv 1-5 (0=offen)|Sprache|Passt, wenn du …|Weniger passend, wenn du …|Link */
+var D={};
+[
+"explora|4|3|4|Englisch, international|modernen, entspannten Luxus mit viel Raum, Design und starker Kulinarik suchst|klassische formelle Abende oder Deutsch an Bord erwartest|https://www.sealected.de/reiseinspirationen/reedereien-im-ueberblick/explora-journeys",
+"silversea|5|2|4|Englisch, international|Butler-Service und klassischen, ruhigen Ultra-Luxus schätzt|einen lockeren Lifestyle-Look oder Deutsch an Bord suchst|https://www.sealected.de/reiseinspirationen/reedereien-im-ueberblick/silversea",
+"regent|5|2|5|Englisch, international|möglichst viel im Reisepreis abgedeckt haben willst, auch Landausflüge|ein modernes, verspieltes Design bevorzugst|https://www.sealected.de/reedereien/regent-seven-seas-cruises",
+"seabourn|5|2|4|Englisch, international|ein intimes Yachtgefühl mit ungezwungener Eleganz suchst|maximal viele inkludierte Landausflüge erwartest|https://www.sealected.de/reedereien/seabourn",
+"oceania|3|3|4|Englisch, international|Kulinarik und ein ruhiges, erwachsenes Bordgefühl priorisierst|Butler-Service in jeder Kategorie erwartest|https://www.sealected.de/reiseinspirationen/reedereien-im-ueberblick/oceania-cruises",
+"hapag|5|2|4|Deutsch &amp; Englisch|Deutsch an Bord und kleine, hochwertige Schiffe wichtig findest|Party und großes Entertainment suchst|https://www.sealected.de/reedereien/hapag-lloyd-cruises",
+"windstar|3|1|3|Englisch, international|lässige Small-Ship-Atmosphäre und besondere Häfen magst|ein umfassendes All-Inclusive-Paket erwartest|https://www.sealected.de/reedereien/windstar-cruises",
+"seacloud|4|1|4|Deutsch &amp; Englisch|echtes Segeln und klassisch-maritime Eleganz erleben willst|moderne Resort-Ausstattung und Shows suchst|https://www.sealected.de/reedereien/sea-cloud-cruises",
+"seadream|4|1|4|Englisch, international|maximale Intimität und lockeren Yacht-Club-Luxus willst|viel Unterhaltung und Auswahl an Bord brauchst|https://www.sealected.de/reedereien/seadream-yacht-club",
+"emerald|4|1|4|Englisch, international|modernes Yacht-Design und einen aktiven, informellen Stil magst|klassische Ultra-Luxus-Formalität suchst|https://www.sealected.de/reedereien/emerald-cruises",
+"scenic|5|2|5|Englisch, international|Ultra-Luxus mit Expeditionsmöglichkeiten verbinden willst|ein günstiges Einstiegsprodukt suchst|https://www.sealected.de/reedereien/scenic-cruises",
+"ponant|4|1|4|Französisch &amp; Englisch|französischen Stil, kleine Schiffe und besondere Routen verbinden möchtest|überwiegend deutschsprachige Betreuung erwartest|https://www.sealected.de/reedereien/ponant",
+"hx|2|2|3|Englisch, teils Deutsch|Natur, Wissenschaft und Expedition wichtiger findest als Luxus|Hotelkomfort und formelle Abende erwartest|https://www.sealected.de/reedereien/hx-expeditions",
+"silversea-expeditions|5|2|4|Englisch, international|echte Expedition ohne Abstriche beim Butler-Komfort willst|ein sportliches, lockeres Expeditionsflair suchst|https://www.sealected.de/reiseinspirationen/reedereien-im-ueberblick/silversea",
+"celebrity|3|5|3|Englisch, international|modernes Design, Auswahl und Entertainment auf großen Schiffen magst|kleine, intime Schiffe bevorzugst|https://www.sealected.de/reiseinspirationen/reedereien-im-ueberblick/celebrity-cruises",
+"azamara|3|2|3|Englisch, international|längere Hafenaufenthalte und Destinationen in den Mittelpunkt stellst|Shows und Trubel an Bord suchst|https://www.sealected.de/reiseinspirationen/reedereien-im-ueberblick/azamara-club-cruises",
+"msc-yacht-club|4|5|4|International, mehrsprachig|einen privaten Suite-Bereich mit Butler und zugleich Großschiff-Angebot willst|insgesamt ein kleines, ruhiges Schiff suchst|https://www.sealected.de/reiseinspirationen/reedereien-im-ueberblick/msc-yacht-club",
+"meinschiff|3|5|4|Deutsch|Deutsch an Bord und viele inkludierte Getränke schätzt|ein kleines Yacht- oder Expeditionsgefühl suchst|https://www.sealected.de/reedereien/tui-cruises-mein-schiff",
+"virgin|3|5|3|Englisch, international|erwachsen, modern und ohne klassische Kreuzfahrtroutine reisen willst|Kinder mitnehmen möchtest (nur Erwachsene)|https://www.sealected.de/reedereien/virgin-voyages",
+"swan|4|1|3|Englisch, international|Boutique-Expedition mit Kultur- und Wissensfokus suchst|ein großes Bordangebot erwartest|https://www.sealected.de/reedereien/swan-hellenic",
+"variety|2|1|2|Englisch, international|sehr kleine Schiffe und ungewöhnliche Häfen wichtiger findest als Suite-Luxus|viele Inklusivleistungen erwartest|https://www.sealected.de/reedereien/variety-cruises",
+"aqua|5|1|4|Englisch, lokale Guides|sehr kleine Gruppen und intensive Naturerlebnisse suchst|klassische Ozeanrouten bevorzugst|https://www.sealected.de/reedereien/aqua-expeditions",
+"aman|5|1|0|noch nicht bestätigt|maximale Privatsphäre und das Aman-Konzept reizvoll findest (Start 2027)|schon heute alle Leistungen final bestätigt haben möchtest|https://www.sealected.de/reedereien/aman-at-sea",
+"riverside|5|2|4|Deutsch &amp; Englisch|Luxus auf europäischen Flüssen mit All-Suite-Komfort und Butler suchst|Hochsee-Routen willst|https://riverside-cruises.com/"
+].forEach(function(r){var p=r.split('|');D[p[0]]={l:+p[1],s:+p[2],i:+p[3],sp:p[4],y:p[5],no:p[6],u:p[7]}});
+
+
+/* Erweiterte Profile: id|Erstkreuzfahrer 1-5|Erstkreuzfahrer-Kommentar|Entertainment 1-5|Formalität 1-5 (1=leger)|Preisniveau 1-5|Bordleben|Gäste & Alter (Richtwert)|Dresscode|Familien & Kinder (0 = offen bei Werten) */
+var X={};
+[
+"explora|4|Gut geeignet: viel inklusive und unkompliziert, aber international und ohne Deutsch an Bord|2|2|5|Elegant und entspannt: Fokus auf Wellness, Lounges und Restaurants statt Shows. Abends eher ruhig.|Internationales Publikum, meist 45 bis 70 Jahre, viele Paare, gehobenes Einkommen.|Smart Casual, kein Smoking oder Abendkleid nötig.|Kinder willkommen, aber kein Familienfokus.",
+"silversea|3|Machbar, aber preislich und im Stil eher für erfahrene Gäste|2|3|5|Klassisch-elegant und ruhig, persönlicher Service, kaum Trubel.|Reiseerfahrene Vielreisende, meist 55 bis 75 Jahre, international.|Elegant Casual, einzelne formellere Abende.|Selten an Bord, kein spezielles Angebot.",
+"regent|3|Für Einsteiger mit hohem Budget gut, weil fast alles inklusive ist|2|3|5|Gediegen und komfortbetont, Fokus auf Ausflüge und gutes Essen.|Überwiegend Nordamerikaner und Briten, meist 60 Jahre und älter.|Resort Casual tagsüber, abends gepflegt.|Selten an Bord, kaum Angebote für Kinder.",
+"seabourn|3|Geeignet, wenn du schon weißt, dass du kleine Schiffe magst|2|3|5|Intim und persönlich, ungezwungene Eleganz, Barbecue an Deck, wenig Programm.|Weltgewandte Gäste, meist 55 bis 75 Jahre, international.|Elegant Casual, ohne Krawattenpflicht.|Selten an Bord.",
+"oceania|4|Gut für Einsteiger mit Genussfokus, ruhiger als Großschiffe|2|3|4|Kultiviert und ruhig, der Abend dreht sich um das Essen. Wenig Shows.|Meist 50 bis 75 Jahre, viele Nordamerikaner, kulinarisch interessiert.|Country Club Casual, keine Formalwear-Pflicht.|Kinder möglich, aber kaum Programm.",
+"hapag|4|Sehr gut für Deutschsprachige, dank Deutsch und Englisch an Bord|2|3|5|Individuell, gepflegt und persönlich, Vorträge und Gespräche statt Show.|Überwiegend deutschsprachige Gäste, meist 55 bis 75 Jahre; auf Expeditionsschiffen etwas jünger.|Tagsüber leger, abends gepflegt, Gala optional.|Kinder möglich, aber nicht der Fokus.",
+"windstar|3|Eher für Gäste, die Small Ships bewusst wollen|1|1|3|Lässig und unkompliziert, Barbecue an Deck, Landgänge im Vordergrund.|Aktive Gäste, meist 45 bis 70 Jahre, viele Wiederholer, überwiegend Nordamerikaner.|Casual auch abends, kein Dresscode.|Selten an Bord.",
+"seacloud|3|Für Einsteiger mit Sinn fürs Maritime, Deutsch an Bord ist ein Plus|1|2|4|Maritim, persönlich, Segel setzen zum Mitmachen. Abends Gespräche statt Show.|Segelbegeisterte, meist 55 bis 75 Jahre, viele Deutschsprachige.|Leger-elegant, zum Kapitänsdinner gepflegter.|Wenig Angebot, Kinder eher unüblich.",
+"seadream|2|Eher für Wiederholer: sehr klein und wenig Programm|1|1|5|Clubartig, privat und locker, spontane Zeitplanung, Aktivitäten am Wasser.|Paare und Freundesgruppen, meist 45 bis 70 Jahre, international.|Yacht Casual, kein Dresscode am Abend.|Kinder unüblich.",
+"emerald|3|Gut, wenn du modernes Design und Aktivität magst|1|1|4|Modern und locker, Marina am Heck, aktiver Reisestil.|Meist 50 bis 75 Jahre, viele Australier, Briten und Europäer.|Casual, abends Smart Casual.|Kinder unüblich.",
+"scenic|3|Möglich für Einsteiger mit sehr hohem Budget|2|2|5|Modern und hochwertig, viele Erlebnisse, kleine Yachten mit Butler-Service.|Meist 55 bis 75 Jahre, viele Australier, Briten und Nordamerikaner.|Smart Casual.|Kinder unüblich.",
+"ponant|3|Für Einsteiger mit Interesse an Route und Natur, französisch geprägt|1|2|4|Französisches Flair, kleines Schiff, viel Fokus auf Ziele und Natur.|Meist 50 bis 75 Jahre, viele Franzosen und Europäer, kulturell interessiert.|Leger-elegant, ohne Formalwear.|Selten an Bord, manche Reisen familientauglich.",
+"hx|3|Gut für Einsteiger, die Natur und Ziel suchen, nicht Luxus|1|1|3|Sehr leger und lehrreich: Vorträge, Landgänge, Kajak und Zodiacs.|Naturinteressierte, breite Spanne von 45 bis 75 Jahre, teils Familien.|Outdoor-Kleidung, sehr leger.|Familien willkommen, je nach Reise.",
+"silversea-expeditions|2|Eher für erfahrene Gäste mit Expeditionswunsch|1|2|5|Ruhig, hochwertig und lehrreich, viele Landgänge mit Guides.|Reiseerfahrene, meist 50 bis 75 Jahre, international.|Casual bis Smart Casual, dazu Outdoor-Kleidung.|Kinder selten.",
+"celebrity|5|Sehr gut für Einsteiger: viel Auswahl, einfaches Ankommen, moderner Stil|4|2|3|Modern und abwechslungsreich, Shows, Bars, Spa, viel Auswahl an Bord.|Bunte Mischung von 35 bis 70 Jahre, viele Nordamerikaner und Briten.|Smart Casual, an ein bis zwei Abenden schicker.|Kinder willkommen, Kinderprogramm an Bord.",
+"azamara|3|Gut, wenn dir Häfen wichtiger sind als Bordprogramm|2|2|3|Entspannt und ohne Show-Trubel, lange Hafenzeiten, Abendprogramm in den Häfen.|Meist 50 bis 75 Jahre, erfahrene Reisende, international.|Country Club Casual.|Kinder selten.",
+"msc-yacht-club|4|Gut: Großschiffkomfort und eigener ruhiger Bereich|5|2|4|Ruhiger Rückzugsbereich mit Butler, außerhalb voller Trubel des Großschiffs.|Yacht Club: Paare 40 bis 65 Jahre; im restlichen Schiff sehr gemischt inklusive Familien.|Casual, Galaabende mit schickerer Kleidung.|Schiff sehr familienfreundlich, der Yacht Club ruhig.",
+"meinschiff|5|Sehr gut für deutschsprachige Einsteiger: alles auf Deutsch, viel inklusive|4|1|3|Leger und deutschsprachig, wie ein großes Wohlfühlresort, viel Programm und Genuss.|Überwiegend Deutschsprachige, breite Mischung, viele 45 bis 70 Jahre, auch Familien.|Leger, kein Dresscode-Zwang.|Sehr gut geeignet, Kinderbetreuung an Bord.",
+"virgin|4|Gut für jüngere Einsteiger, die Erwachsenen-Feeling wollen|5|1|3|Lebendig, sozial, Partys, Shows und Fitness statt klassischer Routine.|Nur Erwachsene ab 18, im Schnitt deutlich jünger (oft 30 bis 55), viele Paare und Freundesgruppen.|Kein Dresscode.|Nicht möglich, ab 18 Jahren.",
+"swan|2|Eher für erfahrene Gäste mit Interesse an Kultur und Natur|1|2|4|Ruhig, vortragsorientiert, kleines Schiff mit Boutique-Gefühl.|Kultur- und wissensinteressiert, meist 55 bis 75 Jahre, überwiegend Briten und Europäer.|Leger-elegant.|Kinder unüblich.",
+"variety|2|Eher für Wiederholer: sehr klein, einfache Ausstattung|1|1|3|Informell, sehr persönlich, jeder Tag ein anderer Hafen oder eine Bucht.|Entdeckungsfreudige, meist 50 bis 75 Jahre, überwiegend Europäer.|Sehr leger.|Selten an Bord.",
+"aqua|1|Nicht klassisch für Einsteiger: exklusive Nischenreisen|1|2|5|Sehr klein und privat, Guides und Naturerlebnisse im Mittelpunkt.|Abenteuerlustige Gäste, 40 bis 70 Jahre, kleine Gruppen.|Leger-elegant, Outdoor-Kleidung.|Kinder auf manchen Reisen möglich.",
+"aman|0|Noch nicht bewertbar, Details vor Marktstart offen|0|0|5|Geplant als sehr privates, ruhiges Aman-Erlebnis.|Noch nicht bestätigt, vermutlich sehr wohlhabende Gäste.|Noch nicht bestätigt.|Noch nicht bestätigt.",
+"riverside|4|Guter Einstieg: kurze Wege, nahe Städte, Deutsch an Bord|1|2|5|Ruhig und elegant, Genuss und Stadtbesuche stehen im Vordergrund.|Deutschsprachige und internationale Gäste, meist 55 bis 80 Jahre.|Elegant Casual, abends gepflegt.|Kinder selten."
+].forEach(function(r){var p=r.split('|');var d=D[p[0]];d.ek=+p[1];d.ekt=p[2];d.en=+p[3];d.fo=+p[4];d.pr=+p[5];d.bo=p[6];d.ga=p[7];d.dr=p[8];d.fa=p[9]});
+
+/* Reiseprofil: id|Kabinen und Suiten|Ideale Reisedauer|Reiseziele (Richtwerte, bitte mit eigener Erfahrung abgleichen) */
+[
+"explora|All-Suite: jede Suite mit Meerblick und privater Terrasse, ab ca. 35 m². Penthouses und Residences bis zur Owner's Residence.|7 bis 14 Nächte, einzelne Reisen ab 5 Nächten.|Mittelmeer, Nordeuropa, Karibik, Nordamerika und Asien, dazu Grand und World Journeys.",
+"silversea|All-Suite mit Butler in jeder Kategorie, fast alle Suiten mit Veranda.|7 bis 14 Nächte, gern auch Grand Voyages und Weltreise.|Weltweit: Mittelmeer, Nordeuropa, Asien, Südpazifik, Afrika und Südamerika.",
+"regent|All-Suite, jede Suite mit Balkon und großzügigem Grundriss, bis zur sehr großen Regent Suite.|10 bis 14 Nächte, lange Grand Voyages und Weltreise.|Weltweit: Mittelmeer, Nordeuropa, Alaska, Karibik, Asien und Afrika.",
+"seabourn|All-Suite, überwiegend mit Veranda, alle mit Meerblick.|7 bis 14 Nächte, Expeditionen 10 bis 21 Nächte.|Mittelmeer, Nordeuropa, Karibik, Alaska und Asien, Antarktis und Arktis mit den Expeditionsschiffen.",
+"oceania|Veranda-Kabinen und Suiten bis zur Owner's Suite, auf den neuen Schiffen auch Einzelkabinen.|10 bis 14 Nächte, gern länger.|Mittelmeer, Nordeuropa, Karibik, Asien, Südsee und Südamerika, dazu Weltreisen.",
+"hapag|EUROPA und EUROPA 2 als All-Suite-Schiffe mit überwiegend Veranda, Expeditionsschiffe mit Kabinen und Suiten, viele mit Balkon.|7 bis 14 Nächte, Expeditionen 12 bis 21 Nächte.|Mittelmeer, Nordland, Arktis und Antarktis, Asien, Südsee und Amazonas, dazu Weltreise.",
+"windstar|Kompakte Kabinen auf den Segelschiffen, Suiten auf den Motoryachten der Star-Klasse.|7 bis 10 Nächte.|Mittelmeer, Karibik, Tahiti, Costa Rica, Alaska und Nordeuropa.",
+"seacloud|Außenkabinen mit Meerblick, historische Eignerkabinen auf der SEA CLOUD, Balkonkabinen auf der SEA CLOUD SPIRIT.|7 bis 10 Nächte.|Mittelmeer, Kanaren, Atlantik, Karibik und Nordeuropa.",
+"seadream|Kompakte Yachtkabinen mit Meerblick, ohne Balkon, dafür viel offenes Deck.|7 Nächte.|Mittelmeer im Sommer, Karibik im Winter.",
+"emerald|Yachtsuiten, fast alle mit Balkon oder Terrasse, modern und kompakt.|7 bis 10 Nächte.|Mittelmeer, Adria, Rotes Meer, Karibik, Mittelamerika und Südostasien.",
+"scenic|All-Suite mit Veranda und Butler in jeder Suite.|10 bis 14 Nächte, Polarreisen bis 20 Nächte.|Antarktis, Arktis, Mittelmeer, Nordeuropa, Japan und Kanada.",
+"ponant|Kabinen und Suiten, fast alle mit Balkon, eher kompakt geschnitten.|7 bis 12 Nächte, Expeditionen länger.|Antarktis, Arktis, Mittelmeer, Kimberley, Südsee, Asien und Amazonas.",
+"hx|Von Innenkabine bis Expeditionssuite, auf den neuen Schiffen viele Balkone.|10 bis 21 Nächte.|Antarktis, Arktis, Grönland, Norwegen, Island, Alaska und Südamerika.",
+"silversea-expeditions|All-Suite mit Butler, viele Suiten mit Balkon.|10 bis 18 Nächte, Galápagos ab 7 Nächten.|Antarktis, Arktis, Galápagos, Kimberley und Südpazifik.",
+"celebrity|Große Auswahl von Innen- bis Suite, hoher Balkonanteil, Suitenbereich The Retreat mit eigener Lounge.|7 Nächte, auch Kurzreisen ab 3 Nächten.|Karibik, Mittelmeer, Nordeuropa, Alaska, Asien, Australien und Galápagos.",
+"azamara|Kabinen und Suiten, Veranda-Kabinen eher kompakt.|7 bis 14 Nächte, gern mit Übernachtungen im Hafen.|Mittelmeer, Nordeuropa, Asien, Südamerika und Afrika, dazu World Voyage.",
+"msc-yacht-club|Yacht-Club-Suiten mit Balkon bis zur Royal Suite, mit eigener Lounge, Restaurant und Pooldeck.|7 Nächte, auch Kurzreisen.|Mittelmeer, Nordeuropa, Karibik und Orient, dazu Weltreisen.",
+"meinschiff|Große Auswahl von Innenkabine bis Suite, sehr hoher Balkonanteil.|7 bis 14 Nächte, auch Kurzreisen.|Mittelmeer, Norwegen, Ostsee, Kanaren, Karibik, Orient und Asien.",
+"virgin|Innen- und Balkonkabinen mit Hängematte bis zu den RockStar Suites, auch Einzelkabinen.|4 bis 8 Nächte.|Karibik, Mittelmeer und Transatlantik, weitere Regionen je Saison.",
+"swan|Überwiegend Balkonsuiten, auf den kleinen Expeditionsschiffen kompakt, aber hochwertig.|10 bis 16 Nächte.|Antarktis, Arktis, Mittelmeer, Rotes Meer, Westafrika und Asien.",
+"variety|Kompakte Außenkabinen, meist ohne Balkon.|7 Nächte.|Griechische Inseln, Adria, Seychellen, Westafrika und Kanaren.",
+"aqua|Wenige großzügige Suiten mit Panoramafenstern.|3 bis 7 Nächte, gut kombinierbar mit einer Rundreise.|Indonesien, Amazonas in Peru und Galápagos.",
+"aman|47 Suiten laut Ankündigung, Details noch nicht final bestätigt.|Noch nicht bestätigt.|Noch nicht bestätigt.",
+"riverside|All-Suite-Flussschiffe, Suiten mit französischem Balkon, in höheren Kategorien mit Butler.|7 Nächte, auch Kurzreisen ab 3 Nächten.|Donau, Rhein, Main, Mosel, Rhône und Saône."
+].forEach(function(r){var p=r.split('|');var d=D[p[0]];d.ka=p[1];d.du=p[2];d.zi=p[3]});
+var E=['Wenig geeignet','Eher für Erfahrene','Gut geeignet','Sehr gut geeignet','Ideal'],
+EN=['Sehr ruhig','Ruhig','Ausgewogen','Lebhaft','Sehr lebhaft'],
+FO=['Sehr leger','Leger','Smart Casual','Elegant','Formell'],
+PR=['€','€€','€€€','€€€€','€€€€€'];
+
+var L=['Komfortabel','Gehoben','Luxuriös','Sehr luxuriös','Ultra-Luxus'],
+S=['Sehr klein','Klein','Mittelgroß','Groß','Sehr groß'],
+I=['Wenig','Grundlegend','Solide','Umfangreich','Sehr umfassend'];
+
+function init(root){
+var $=function(id){return root.querySelector('#'+id)};
+var grid=$('rv-grid'),cards=[].slice.call(grid.querySelectorAll('.rv-card')),sel=[],flt='alle';
+var info={};
+cards.forEach(function(c){info[c.dataset.id]={n:c.querySelector('strong').textContent,c:c.querySelector('small').innerHTML,img:c.querySelector('img').src,f:c.dataset.f.split(' ')}});
+
+/* Bild-Fallback: fehlende oder blockierte Bilder durch Navy-Fläche mit Namen ersetzen */
+function noImg(c){var im=c.querySelector('.ph img'),ph=c.querySelector('.ph');if(!im)return;info[c.dataset.id].ok=false;ph.textContent=info[c.dataset.id].n;ph.classList.add('rv-ph0')}
+cards.forEach(function(c){var im=c.querySelector('.ph img');info[c.dataset.id].ok=true;
+if(im.complete&&im.naturalWidth===0&&im.currentSrc)noImg(c);else im.addEventListener('error',function(){noImg(c);if(sel.indexOf(c.dataset.id)>-1)compare()})});
+var hero=root.querySelector('.rv-hero>img');if(hero)hero.addEventListener('error',function(){hero.remove()});
+
+/* volle Breite unabhängig vom Webador-Container */
+function fit(){
+root.style.left='0';root.style.marginLeft='0';root.style.width=document.documentElement.clientWidth+'px';
+var l=root.getBoundingClientRect().left;root.style.marginLeft=(-l)+'px'}
+fit();window.addEventListener('resize',fit);window.addEventListener('load',fit);setTimeout(fit,800);
+
+function meter(t,v,w){return '<div class="rv-m"><div><span>'+t+'</span><b>'+(v?w[v-1]:'noch offen')+'</b></div><i><u style="width:'+v*20+'%"></u></i></div>'}
+
+function compare(){
+var ids=sel.slice(),out=$('rv-out'),pts=[];
+var bs=ids.slice().sort(function(a,b){return D[a].s-D[b].s});
+if(D[bs[0]].s<D[bs[bs.length-1]].s)pts.push('Das kleinste Schiff bietet '+info[bs[0]].n+', das größte '+info[bs[bs.length-1]].n+'.');
+var bi=ids.slice().sort(function(a,b){return D[b].i-D[a].i});
+if(D[bi[0]].i>D[bi[bi.length-1]].i)pts.push('Den größten Inklusivumfang hat '+info[bi[0]].n+'.');
+var de=ids.filter(function(x){return /Deutsch/.test(D[x].sp)});
+if(de.length&&de.length<ids.length)pts.push('Deutsch an Bord gibt es bei '+de.map(function(x){return info[x].n}).join(' und ')+'.');
+var be=ids.slice().sort(function(a,b){return D[b].ek-D[a].ek});
+if(D[be[0]].ek>D[be[be.length-1]].ek)pts.push('Am einfachsten für Erstkreuzfahrer: '+info[be[0]].n+'.');
+var bl=ids.slice().sort(function(a,b){return D[b].en-D[a].en});
+if(D[bl[0]].en>D[bl[bl.length-1]].en)pts.push('Das lebhafteste Bordleben hat '+info[bl[0]].n+'.');
+var bf=ids.slice().sort(function(a,b){return D[a].fo-D[b].fo});
+if(D[bf[0]].fo>0&&D[bf[0]].fo<D[bf[bf.length-1]].fo)pts.push('Am lockersten geht es bei '+info[bf[0]].n+' zu.');
+$('rv-sum').textContent=pts.join(' ')||'Die Profile liegen bei Größe, Sprache und Leistungen nah beieinander. Achte auf Atmosphäre und Reisestil.';
+var e=$('rv-cols');e.style.setProperty('--n',ids.length);
+e.innerHTML=ids.map(function(x){var d=D[x],n=info[x];
+return '<article class="rv-col">'+(n.ok?'<div class="ph"><img src="'+n.img+'" alt="'+n.n+'" loading="lazy" referrerpolicy="no-referrer"></div>':'<div class="ph rv-ph0">'+n.n+'</div>')+'<div class="in"><h3>'+n.n+'</h3><p class="cat">'+n.c+'</p>'
++meter('Für Erstkreuzfahrer',d.ek,E)+'<p class="rv-ek">'+d.ekt+'</p>'
++meter('Luxusniveau',d.l,L)+meter('Schiffsgröße',d.s,S)+meter('Inklusivleistungen',d.i,I)+meter('Bordleben und Entertainment',d.en,EN)+meter('Formalität am Abend',d.fo,FO)+meter('Preisniveau',d.pr,PR)
++'<p class="rv-grp">DEINE REISE</p>'
++'<div class="rv-row"><b>Kabinen und Suiten</b>'+d.ka+'</div>'
++'<div class="rv-row"><b>Ideale Reisedauer</b>'+d.du+'</div>'
++'<div class="rv-row"><b>Reiseziele</b>'+d.zi+'</div>'
++'<p class="rv-grp">AN BORD</p>'
++'<div class="rv-row"><b>Bordleben</b>'+d.bo+'</div>'
++'<div class="rv-row"><b>Gäste und Altersdurchschnitt</b>'+d.ga+'</div>'
++'<div class="rv-row"><b>Dresscode</b>'+d.dr+'</div>'
++'<div class="rv-row"><b>Familien und Kinder</b>'+d.fa+'</div>'
++'<div class="rv-row"><b>Bordsprache</b>'+d.sp+'</div>'
++'<p class="rv-yes"><b>Passt zu dir, wenn du …</b>'+d.y+'.</p>'
++'<p class="rv-no"><b>Weniger passend, wenn du …</b>'+d.no+'.</p>'
++'<a href="'+d.u+'">'+(x==='riverside'?'Zur Reederei-Website':'Zum SEALECTED-Profil')+'</a></div></article>'}).join('');
+out.hidden=false}
+
+function render(){
+var term=$('rv-search').value.toLowerCase().trim(),vis=0;
+cards.forEach(function(c){
+var id=c.dataset.id,on=sel.indexOf(id)>-1;
+var ok=(flt==='alle'||info[id].f.indexOf(flt)>-1)&&(!term||info[id].n.toLowerCase().indexOf(term)>-1);
+c.hidden=!ok;if(ok)vis++;
+c.classList.toggle('sel',on);c.setAttribute('aria-pressed',on)});
+$('rv-empty').hidden=vis>0;
+$('rv-chips').innerHTML=sel.length?sel.map(function(id){return '<button type="button" data-rm="'+id+'" aria-label="'+info[id].n+' entfernen">'+info[id].n+'</button>'}).join('')+'<span>'+sel.length+' von 3</span>':'<span>Noch nichts gewählt: wähle zwei oder drei Reedereien.</span>';
+$('rv-go').disabled=sel.length<2;
+if(sel.length<2)$('rv-out').hidden=true;else compare()}
+
+grid.addEventListener('click',function(ev){
+var c=ev.target.closest('.rv-card');if(!c)return;
+var i=sel.indexOf(c.dataset.id);
+if(i>-1)sel.splice(i,1);
+else if(sel.length<3)sel.push(c.dataset.id);
+else{$('rv-chips').innerHTML='<span>Maximal drei Reedereien: entferne zuerst eine Auswahl.</span>';return}
+render()});
+$('rv-chips').addEventListener('click',function(ev){var b=ev.target.closest('[data-rm]');if(!b)return;sel.splice(sel.indexOf(b.dataset.rm),1);render()});
+$('rv-filters').addEventListener('click',function(ev){
+var b=ev.target.closest('[data-f]');if(!b)return;flt=b.dataset.f;
+[].forEach.call($('rv-filters').children,function(x){x.classList.toggle('on',x===b)});render()});
+$('rv-search').addEventListener('input',render);
+$('rv-reset').addEventListener('click',function(){sel=[];flt='alle';$('rv-search').value='';
+[].forEach.call($('rv-filters').children,function(x){x.classList.toggle('on',x.dataset.f==='alle')});render()});
+$('rv-go').addEventListener('click',function(){$('rv-out').scrollIntoView({behavior:'smooth',block:'start'})});
+render()}
+
+/* Webador lädt Skripte teils vor dem HTML: sicher starten */
+function boot(){var r=document.getElementById('rv');
+if(!r||r.getAttribute('data-ready')||!r.querySelector('#rv-grid'))return false;
+r.setAttribute('data-ready','1');init(r);return true}
+if(!boot()){
+document.addEventListener('DOMContentLoaded',boot);window.addEventListener('load',boot);
+var t=0,h=setInterval(function(){if(boot()||++t>40)clearInterval(h)},250)}
+})();
+</script>
